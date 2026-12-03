@@ -22,9 +22,9 @@
   <link rel="preload" href="/assets/fonts/cairo-v35-arabic-700.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Stylesheets -->
-  <link rel="stylesheet" href="/assets/css/fonts.css?v=20261125">
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261125">
-</head>
+  <style>@font-face{font-family:Cairo;font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/cairo-v35-arabic-700.woff2) format("woff2");unicode-range:U+0600-06FF,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE80-FEFC}@font-face{font-family:Cairo;font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/cairo-v35-arabic-700.woff2) format("woff2");unicode-range:U+0600-06FF,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE80-FEFC}@font-face{font-family:Cairo;font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/cairo-v35-arabic-700.woff2) format("woff2");unicode-range:U+0600-06FF,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE80-FEFC}@font-face{font-family:Cairo;font-style:normal;font-weight:800;font-display:swap;src:url(/assets/fonts/cairo-v35-arabic-700.woff2) format("woff2");unicode-range:U+0600-06FF,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE80-FEFC}</style>
+  <link rel="stylesheet" href="/assets/css/content.min.css?v=20261126">
+  </head>
 
 <body>
 
@@ -35,8 +35,8 @@
       <div class="sayyaf-nav-wrapper">
         <a href="/" class="sayyaf-brand-logo" aria-label="الرئيسية - صياف للتكييف">
           <picture>
-            <source media="(max-width: 991px)" srcset="/assets/images/logo-mobile.webp">
-            <img src="/assets/images/logo-pc.webp" alt="صياف للتكييف" width="76" height="60" class="sayyaf-logo-img">
+            <source media="(max-width: 991px)" srcset="/assets/images/logo-mobile-117.webp 1x, /assets/images/logo-mobile-234.webp 2x">
+            <img src="/assets/images/logo-pc-76.webp" srcset="/assets/images/logo-pc-76.webp 1x, /assets/images/logo-pc-152.webp 2x" alt="صياف للتكييف" width="76" height="60" class="sayyaf-logo-img">
           </picture>
         </a>
 
@@ -54,7 +54,7 @@
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
               stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path
-                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
             </svg>
             <span>0538972324</span>
           </a>
@@ -83,10 +83,10 @@
 
   <!-- Mobile Navigation Drawer -->
   <div class="sayyaf-drawer-backdrop" aria-hidden="true"></div>
-  <aside class="sayyaf-drawer" aria-label="قائمة الجوال">
+  <aside class="sayyaf-drawer" aria-label="قائمة الجوال" aria-hidden="true" inert>
     <div class="sayyaf-drawer-header">
       <div class="sayyaf-brand-logo">
-        <img src="/assets/images/logo-mobile.webp" alt="صياف للتكييف" width="117" height="40"
+        <img src="/assets/images/logo-mobile-117.webp" srcset="/assets/images/logo-mobile-117.webp 1x, /assets/images/logo-mobile-234.webp 2x" loading="lazy" alt="صياف للتكييف" width="117" height="40"
           style="height: 38px; width: auto;">
       </div>
       <button type="button" class="sayyaf-drawer-close" aria-label="إغلاق القائمة">
@@ -141,7 +141,7 @@
       <a href="tel:+966538972324" class="sayyaf-btn-lg sayyaf-btn-call" style="width: 100%;">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
           <path
-            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
         </svg>
         <span>اتصال: 0538972324</span>
       </a>
@@ -203,7 +203,7 @@
         <!-- Col 1: Brand & About -->
         <div>
           <div style="margin-bottom: 1.25rem;">
-            <img src="/assets/images/logo-footer.webp" alt="صياف للتكييف" width="160" height="55"
+            <img src="/assets/images/logo-footer-160.webp" srcset="/assets/images/logo-footer-160.webp 1x, /assets/images/logo-footer-320.webp 2x" loading="lazy" alt="صياف للتكييف" width="160" height="55"
               style="height: 50px; width: auto;">
           </div>
           <p style="color: #94a3b8; font-size: 0.92rem; line-height: 1.7; margin-bottom: 1.5rem;">
@@ -297,7 +297,7 @@
             <div class="footer-contact-row">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
                 <path
-                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
               </svg>
               <span>الهاتف المباشر: <a href="tel:+966538972324"
                   style="color: #38bdf8; font-weight: 700;">0538972324</a></span>
@@ -317,8 +317,8 @@
                 <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
                 <polyline points="22,6 12,13 2,6"></polyline>
               </svg>
-              <span>البريد الإلكتروني: <a href="mailto:info@sayyafac.com"
-                  style="color: #38bdf8;">info@sayyafac.com</a></span>
+              <!--email_off--><span>البريد الإلكتروني: <a href="mailto:info@sayyafac.com"
+                  style="color: #38bdf8;">info@sayyafac.com</a></span><!--/email_off-->
             </div>
             <div class="footer-contact-row">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
@@ -344,7 +344,7 @@
       <a href="tel:+966538972324" class="mobile-sticky-btn btn-call" aria-label="اتصال هاتفي مباشر">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
           <path
-            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
         </svg>
         <span>اتصال مباشر</span>
       </a>
@@ -358,7 +358,7 @@
       </a>
     </div>
 
-    <script src="/assets/js/main.js?v=20261125" defer></script>
+    <script src="/assets/js/main.min.js?v=20261126" defer></script>
 </body>
 
 </html>

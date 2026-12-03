@@ -43,863 +43,10 @@
   <link rel="preload" href="/assets/fonts/cairo-v35-arabic-700.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Stylesheets (ZERO CSS @import) -->
-  <link rel="stylesheet" href="/assets/css/fonts.css?v=20261125">
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261125">
-
-  <style>
-    /* Critical Above-The-Fold Styles (Mobile-First Hero CTAs) */
-    .hero-btn-group {
-      display: flex;
-      flex-direction: column;
-      width: 100%;
-      gap: 0.75rem;
-      margin-top: 1.5rem;
-    }
-
-    .hero-btn-item {
-      width: 100%;
-      min-height: 52px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 0.85rem 1.5rem;
-      font-size: 1.05rem;
-      font-weight: 700;
-      border-radius: var(--radius-md);
-      box-sizing: border-box;
-      text-decoration: none;
-      touch-action: manipulation;
-      transition: all 0.2s ease;
-    }
-
-    @media (min-width: 641px) {
-      .hero-btn-group {
-        flex-direction: row;
-        flex-wrap: wrap;
-        width: auto;
-        gap: 1rem;
-      }
-
-      .hero-btn-item {
-        width: auto;
-        flex: 1 1 200px;
-      }
-    }
-  </style>
-
+  <style>@font-face{font-family:Cairo;font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/cairo-v35-arabic-700.woff2) format("woff2");unicode-range:U+0600-06FF,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE80-FEFC}@font-face{font-family:Cairo;font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/cairo-v35-arabic-700.woff2) format("woff2");unicode-range:U+0600-06FF,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE80-FEFC}@font-face{font-family:Cairo;font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/cairo-v35-arabic-700.woff2) format("woff2");unicode-range:U+0600-06FF,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE80-FEFC}@font-face{font-family:Cairo;font-style:normal;font-weight:800;font-display:swap;src:url(/assets/fonts/cairo-v35-arabic-700.woff2) format("woff2");unicode-range:U+0600-06FF,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE80-FEFC}</style>
+  <link rel="stylesheet" href="/assets/css/style.min.css?v=20261126">
   <!-- Connected Entity Graph Schema (@graph) -->
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebSite",
-      "@id": "https://sayyafac.com/#website",
-      "url": "https://sayyafac.com/",
-      "name": "صياف للتكييف",
-      "alternateName": "Sayyaf AC",
-      "description": "مركز صياف للتكييف الرسمي بالطائف: خدمات فك ونقل وتركيب وصيانة وتنظيف وتأسيس نحاس مكيفات سبليت ودولابي وشباك بضمان ميداني معتمد.",
-      "inLanguage": "ar-SA",
-      "publisher": {
-        "@id": "https://sayyafac.com/#HVACBusiness"
-      },
-      "potentialAction": [
-        {
-          "@type": "CommunicateAction",
-          "name": "اتصال هاتفي مباشر لطلب الخدمة",
-          "description": "طلب الخدمة والحجز الميداني الفوري عبر الاتصال المباشر",
-          "target": "tel:+966538972324",
-          "recipient": {
-            "@id": "https://sayyafac.com/#HVACBusiness"
-          }
-        },
-        {
-          "@type": "CommunicateAction",
-          "name": "مراسلة الدعم الفني والحجز عبر واتساب",
-          "description": "إرسال الموقع وحجز الموعد الفني عبر محادثة واتساب الفورية",
-          "target": "https://wa.me/966538972324",
-          "recipient": {
-            "@id": "https://sayyafac.com/#HVACBusiness"
-          }
-        },
-        {
-          "@type": "ReserveAction",
-          "name": "حجز موعد خدمة تكييف ميدانية",
-          "description": "طلب معاينة أو حجز موعد صيانة أو تركيب مكيفات بالطائف",
-          "target": {
-            "@type": "EntryPoint",
-            "urlTemplate": "https://wa.me/966538972324?text=طلب%20خدمة%20تكييف%20من%20موقع%20صياف",
-            "inLanguage": "ar-SA",
-            "actionPlatform": [
-              "http://schema.org/DesktopWebPlatform",
-              "http://schema.org/MobileWebPlatform"
-            ]
-          },
-          "result": {
-            "@type": "Reservation",
-            "name": "حجز خدمة فك وتركيب تكييف"
-          }
-        }
-      ]
-    },
-    {
-      "@type": "ItemPage",
-      "@id": "https://sayyafac.com/cleaning/#webpage",
-      "url": "https://sayyafac.com/cleaning/",
-      "name": "تنظيف وغسيل مكيفات سبليت ودولابي بالموقع في الطائف | صياف للتكييف",
-      "description": "تنظيف وغسيل مكيفات سبليت ودولابي بالموقع في الطائف بدون فك الجدار بواسطة أغطية حماية عازلة ومضخات ضغط مائي دقيقة وتعقيم المبخر والبلاور بضمان معتمد.",
-      "inLanguage": "ar-SA",
-      "isPartOf": {
-        "@id": "https://sayyafac.com/#website"
-      },
-      "about": {
-        "@id": "https://sayyafac.com/#HVACBusiness"
-      },
-      "mainEntity": {
-        "@id": "https://sayyafac.com/cleaning/#service"
-      },
-      "breadcrumb": {
-        "@id": "https://sayyafac.com/cleaning/#breadcrumb"
-      }
-    },
-    {
-      "@type": "City",
-      "@id": "https://sayyafac.com/#place-taif",
-      "name": "الطائف",
-      "alternateName": "Taif",
-      "sameAs": [
-        "https://www.wikidata.org/wiki/Q182640",
-        "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81"
-      ]
-    },
-    {
-      "@type": "HVACBusiness",
-      "@id": "https://sayyafac.com/#HVACBusiness",
-      "name": "صياف للتكييف",
-      "alternateName": "Sayyaf AC",
-      "url": "https://sayyafac.com/",
-      "logo": {
-        "@type": "ImageObject",
-        "@id": "https://sayyafac.com/#logo",
-        "url": "https://sayyafac.com/assets/images/logo.png",
-        "contentUrl": "https://sayyafac.com/assets/images/logo.png",
-        "width": 1120,
-        "height": 384,
-        "caption": "شعار صياف للتكييف بالطائف",
-        "inLanguage": "ar-SA"
-      },
-      "image": "https://sayyafac.com/assets/images/install-after-aston-indoor.webp",
-      "description": "مركز متخصص في خدمات فك ونقل وتركيب وصيانة وتنظيف وتأسيس مكيفات سبليت ودولابي وشباك في مدينة الطائف وضواحيها بإشراف هندسي وضمان ميداني موثق.",
-      "founder": {
-        "@id": "https://sayyafac.com/#abu-issa"
-      },
-      "telephone": "+966538972324",
-      "email": "info@sayyafac.com",
-      "priceRange": "SAR 50 - SAR 350",
-      "paymentAccepted": "Cash, Mada, Bank Transfer",
-      "currenciesAccepted": "SAR",
-      "hasMap": "https://maps.google.com/?q=21.256835196480665,40.408051642763986",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "شارع عور، حي أم العراد",
-        "addressLocality": "الطائف",
-        "addressRegion": "منطقة مكة المكرمة",
-        "postalCode": "26511",
-        "addressCountry": "SA"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 21.256835196480665,
-        "longitude": 40.408051642763986
-      },
-      "openingHoursSpecification": [
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": [
-            "Saturday",
-            "Sunday",
-            "Monday",
-            "Tuesday",
-            "Wednesday",
-            "Thursday"
-          ],
-          "opens": "07:00",
-          "closes": "23:50"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": [
-            "Friday"
-          ],
-          "opens": "14:00",
-          "closes": "23:50"
-        }
-      ],
-      "areaServed": [
-        {
-          "@id": "https://sayyafac.com/#place-taif"
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "مخططات الوسام",
-          "containedInPlace": {
-            "@id": "https://sayyafac.com/#place-taif"
-          }
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "حي شهار",
-          "containedInPlace": {
-            "@id": "https://sayyafac.com/#place-taif"
-          }
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "حي السداد",
-          "containedInPlace": {
-            "@id": "https://sayyafac.com/#place-taif"
-          }
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "حي الردف",
-          "containedInPlace": {
-            "@id": "https://sayyafac.com/#place-taif"
-          }
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "حي الخالدية",
-          "containedInPlace": {
-            "@id": "https://sayyafac.com/#place-taif"
-          }
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "حي أم العراد",
-          "containedInPlace": {
-            "@id": "https://sayyafac.com/#place-taif"
-          }
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "حي قروى",
-          "containedInPlace": {
-            "@id": "https://sayyafac.com/#place-taif"
-          }
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "حي مسرة",
-          "containedInPlace": {
-            "@id": "https://sayyafac.com/#place-taif"
-          }
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "حي الأحباب",
-          "containedInPlace": {
-            "@id": "https://sayyafac.com/#place-taif"
-          }
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "الحوية",
-          "containedInPlace": {
-            "@id": "https://sayyafac.com/#place-taif"
-          }
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "الحلقة الشرقية",
-          "containedInPlace": {
-            "@id": "https://sayyafac.com/#place-taif"
-          }
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "الحلقة الغربية",
-          "containedInPlace": {
-            "@id": "https://sayyafac.com/#place-taif"
-          }
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "حي القيم",
-          "containedInPlace": {
-            "@id": "https://sayyafac.com/#place-taif"
-          }
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "حي الفيصلية",
-          "containedInPlace": {
-            "@id": "https://sayyafac.com/#place-taif"
-          }
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "حي الورود",
-          "containedInPlace": {
-            "@id": "https://sayyafac.com/#place-taif"
-          }
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "حي النسيم",
-          "containedInPlace": {
-            "@id": "https://sayyafac.com/#place-taif"
-          }
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "حي الجال",
-          "containedInPlace": {
-            "@id": "https://sayyafac.com/#place-taif"
-          }
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "حي جبرة",
-          "containedInPlace": {
-            "@id": "https://sayyafac.com/#place-taif"
-          }
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "حي السلامة",
-          "containedInPlace": {
-            "@id": "https://sayyafac.com/#place-taif"
-          }
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "حي المثناة",
-          "containedInPlace": {
-            "@id": "https://sayyafac.com/#place-taif"
-          }
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "حي العزيزية",
-          "containedInPlace": {
-            "@id": "https://sayyafac.com/#place-taif"
-          }
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "حي شبرا",
-          "containedInPlace": {
-            "@id": "https://sayyafac.com/#place-taif"
-          }
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "منطقة وادي وج",
-          "containedInPlace": {
-            "@id": "https://sayyafac.com/#place-taif"
-          }
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "حي الرحاب",
-          "containedInPlace": {
-            "@id": "https://sayyafac.com/#place-taif"
-          }
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "الهدا",
-          "containedInPlace": {
-            "@id": "https://sayyafac.com/#place-taif"
-          }
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "الشفا",
-          "containedInPlace": {
-            "@id": "https://sayyafac.com/#place-taif"
-          }
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "السيل الصغير",
-          "containedInPlace": {
-            "@id": "https://sayyafac.com/#place-taif"
-          }
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "السيل الكبير",
-          "containedInPlace": {
-            "@id": "https://sayyafac.com/#place-taif"
-          }
-        }
-      ],
-      "knowsAbout": [
-        "فك وتركيب مكيفات سبليت بالطائف",
-        "صيانة وإصلاح مكيفات سبليت ودولابي",
-        "تنظيف وغسيل مكيفات بالموقع",
-        "تأسيس وتمديد شبكات نحاس مولر أمريكي",
-        "شحن وتعبئة فريون R410A و R22",
-        "تفريغ الفاكيوم بمضخات ثنائية المرحلة"
-      ],
-      "sameAs": [
-        "https://www.openstreetmap.org/node/14354595098",
-        "https://www.instagram.com/sayyaf_ac",
-        "https://facebook.com/sayyafac.official",
-        "https://www.tiktok.com/@sayyaf_ac",
-        "https://www.pinterest.com/sayyafac/"
-      ],
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "@id": "https://sayyafac.com/#service-catalog",
-        "name": "دليل خدمات تكييف صياف بالطائف",
-        "itemListElement": [
-          {
-            "@type": "Offer",
-            "name": "خدمات فك ونقل وتركيب المكيفات",
-            "url": "https://sayyafac.com/",
-            "priceSpecification": {
-              "@type": "PriceSpecification",
-              "priceCurrency": "SAR",
-              "minPrice": "100",
-              "maxPrice": "350"
-            },
-            "itemOffered": {
-              "@type": "Service",
-              "@id": "https://sayyafac.com/#service-relocation",
-              "name": "فك وتركيب ونقل مكيفات بالطائف",
-              "url": "https://sayyafac.com/",
-              "provider": {
-                "@id": "https://sayyafac.com/#HVACBusiness"
-              }
-            }
-          },
-          {
-            "@type": "Offer",
-            "name": "فني تركيب مكيفات سبليت",
-            "url": "https://sayyafac.com/split-ac-installation-technician/",
-            "priceSpecification": {
-              "@type": "PriceSpecification",
-              "priceCurrency": "SAR",
-              "minPrice": "90",
-              "maxPrice": "180"
-            },
-            "itemOffered": {
-              "@type": "Service",
-              "@id": "https://sayyafac.com/split-ac-installation-technician/#service",
-              "name": "فني تركيب مكيفات سبليت بالطائف",
-              "url": "https://sayyafac.com/split-ac-installation-technician/",
-              "provider": {
-                "@id": "https://sayyafac.com/#HVACBusiness"
-              }
-            }
-          },
-          {
-            "@type": "Offer",
-            "name": "صيانة وتصليح مكيفات وتعبئة فريون",
-            "url": "https://sayyafac.com/maintenance/",
-            "priceSpecification": {
-              "@type": "PriceSpecification",
-              "priceCurrency": "SAR",
-              "minPrice": "50",
-              "maxPrice": "220"
-            },
-            "itemOffered": {
-              "@type": "Service",
-              "@id": "https://sayyafac.com/maintenance/#service",
-              "name": "صيانة وتصليح مكيفات وتعبئة فريون",
-              "url": "https://sayyafac.com/maintenance/",
-              "provider": {
-                "@id": "https://sayyafac.com/#HVACBusiness"
-              }
-            }
-          },
-          {
-            "@type": "Offer",
-            "name": "تنظيف وغسيل مكيفات بالموقع",
-            "url": "https://sayyafac.com/cleaning/",
-            "priceSpecification": {
-              "@type": "PriceSpecification",
-              "priceCurrency": "SAR",
-              "minPrice": "60",
-              "maxPrice": "180"
-            },
-            "itemOffered": {
-              "@type": "Service",
-              "@id": "https://sayyafac.com/cleaning/#service",
-              "name": "تنظيف وغسيل مكيفات بالطائف",
-              "url": "https://sayyafac.com/cleaning/",
-              "provider": {
-                "@id": "https://sayyafac.com/#HVACBusiness"
-              }
-            }
-          },
-          {
-            "@type": "Offer",
-            "name": "تأسيس وتمديد مواسير النحاس",
-            "url": "https://sayyafac.com/copper-piping/",
-            "priceSpecification": {
-              "@type": "PriceSpecification",
-              "priceCurrency": "SAR",
-              "minPrice": "25",
-              "maxPrice": "60"
-            },
-            "itemOffered": {
-              "@type": "Service",
-              "@id": "https://sayyafac.com/copper-piping/#service",
-              "name": "تأسيس وتمديد مواسير نحاس مكيفات بالطائف للفلل والمشاريع",
-              "url": "https://sayyafac.com/copper-piping/",
-              "provider": {
-                "@id": "https://sayyafac.com/#HVACBusiness"
-              }
-            }
-          }
-        ]
-      },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+966538972324",
-        "contactType": "customer service",
-        "areaServed": {
-          "@id": "https://sayyafac.com/#place-taif"
-        },
-        "availableLanguage": [
-          "Arabic"
-        ]
-      },
-      "potentialAction": [
-        {
-          "@type": "CommunicateAction",
-          "name": "اتصال هاتفي مباشر لطلب الخدمة",
-          "description": "طلب الخدمة والحجز الميداني الفوري عبر الاتصال المباشر",
-          "target": "tel:+966538972324",
-          "recipient": {
-            "@id": "https://sayyafac.com/#HVACBusiness"
-          }
-        },
-        {
-          "@type": "CommunicateAction",
-          "name": "مراسلة الدعم الفني والحجز عبر واتساب",
-          "description": "إرسال الموقع وحجز الموعد الفني عبر محادثة واتساب الفورية",
-          "target": "https://wa.me/966538972324",
-          "recipient": {
-            "@id": "https://sayyafac.com/#HVACBusiness"
-          }
-        },
-        {
-          "@type": "ReserveAction",
-          "name": "حجز موعد خدمة تكييف ميدانية",
-          "description": "طلب معاينة أو حجز موعد صيانة أو تركيب مكيفات بالطائف",
-          "target": {
-            "@type": "EntryPoint",
-            "urlTemplate": "https://sayyafac.com/contact/",
-            "inLanguage": "ar-SA",
-            "actionPlatform": [
-              "http://schema.org/DesktopWebPlatform",
-              "http://schema.org/MobileWebPlatform"
-            ]
-          },
-          "result": {
-            "@type": "Reservation",
-            "name": "تأكيد موعد الخدمة الميدانية"
-          }
-        }
-      ]
-    },
-    {
-      "@type": "Person",
-      "@id": "https://sayyafac.com/#abu-issa",
-      "name": "الفني أبو عيسى",
-      "jobTitle": "كبير فنيي التكييف والتبريد والمشرف الميداني العام",
-      "url": "https://sayyafac.com/about/",
-      "description": "كبير فنيي التكييف والتبريد والمشرف الميداني العام في صياف للتكييف بالطائف، بخبرة تفوق 12 عاماً في تأسيس وتركيب وصيانة أنظمة التكييف بالمملكة العربية السعودية.",
-      "telephone": "+966538972324",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "شارع عور، حي أم العراد",
-        "addressLocality": "الطائف",
-        "addressRegion": "منطقة مكة المكرمة",
-        "postalCode": "26511",
-        "addressCountry": "SA"
-      },
-      "worksFor": {
-        "@id": "https://sayyafac.com/#HVACBusiness"
-      },
-      "knowsAbout": [
-        "تأسيس وتمديد شبكات النحاس الأمريكي مولر",
-        "تركيب وتثبيت مكيفات سبليت ودولابي وشباك",
-        "تفريغ الفاكيوم بمضخات سحب الهواء ثنائية المرحلة",
-        "شحن وتعبئة فريون R410A و R22 بالميزان الإلكتروني",
-        "صيانة وتشخيص أعطال التكييف وكشف تهريب الغاز بالنيتروجين",
-        "غسيل وتنظيف المكيفات بالموقع وعزل اللوحات الإلكترونية PCB"
-      ]
-    },
-    {
-      "@type": "Service",
-      "@id": "https://sayyafac.com/cleaning/#service",
-      "url": "https://sayyafac.com/cleaning/",
-      "name": "تنظيف وغسيل مكيفات بالطائف",
-      "serviceType": "تنظيف وغسيل مكيفات ",
-      "provider": {
-        "@id": "https://sayyafac.com/#HVACBusiness"
-      },
-      "areaServed": {
-        "@id": "https://sayyafac.com/#place-taif"
-      },
-      "description": "غسيل وتنظيف عميق لمكيفات السبليت في الموقع بدون فك الجدار بواسطة أغطية حماية عازلة ومضخات ضغط مائي محسوبة وتنظيف البلاور وحوض الصرف وتعقيم المبخر.",
-      "termsOfService": "ضمان سلامة الدوائر الإلكترونية والتشغيل الفوري بنسبة 100% ونظافة الغرفة والأثاث بدون أي رذاذ.",
-      "offers": {
-        "@type": "AggregateOffer",
-        "priceCurrency": "SAR",
-        "lowPrice": "60",
-        "highPrice": "180",
-        "offerCount": "5"
-      },
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "باقات وأسعار تنظيف وغسيل المكيفات بالطائف",
-        "itemListElement": [
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "غسيل مكيف سبليت مفرد بالموقع"
-            },
-            "price": "80",
-            "priceCurrency": "SAR",
-            "seller": {
-              "@id": "https://sayyafac.com/#HVACBusiness"
-            },
-            "areaServed": {
-              "@id": "https://sayyafac.com/#place-taif"
-            },
-            "priceSpecification": {
-              "@type": "PriceSpecification",
-              "priceCurrency": "SAR",
-              "minPrice": "80",
-              "maxPrice": "120"
-            },
-            "description": "غسيل شامل للوحدتين بجراب الحماية المعلق وتسليك الصرف وتعقيم طبي (80 إلى 120 ريال)."
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "باقة الشقق السكنية (3 إلى 4 مكيفات)"
-            },
-            "price": "75",
-            "priceCurrency": "SAR",
-            "seller": {
-              "@id": "https://sayyafac.com/#HVACBusiness"
-            },
-            "areaServed": {
-              "@id": "https://sayyafac.com/#place-taif"
-            },
-            "priceSpecification": {
-              "@type": "UnitPriceSpecification",
-              "priceCurrency": "SAR",
-              "minPrice": "75",
-              "maxPrice": "85",
-              "unitText": "مكيف",
-              "referenceQuantity": {
-                "@type": "QuantitativeValue",
-                "value": "1",
-                "unitCode": "C62"
-              },
-              "eligibleQuantity": {
-                "@type": "QuantitativeValue",
-                "minValue": "3",
-                "maxValue": "4",
-                "unitCode": "C62"
-              }
-            },
-            "description": "غسيل كامل للوحدات الداخلية والخارجية بجراب الحماية وتطهير مجاري الصرف (75 إلى 85 ريال للجهاز عند طلب 3 إلى 4 مكيفات)."
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "باقة الفلل والمباني (5 مكيفات فأكثر)"
-            },
-            "price": "70",
-            "priceCurrency": "SAR",
-            "seller": {
-              "@id": "https://sayyafac.com/#HVACBusiness"
-            },
-            "areaServed": {
-              "@id": "https://sayyafac.com/#place-taif"
-            },
-            "priceSpecification": {
-              "@type": "UnitPriceSpecification",
-              "priceCurrency": "SAR",
-              "price": "70",
-              "unitText": "مكيف",
-              "referenceQuantity": {
-                "@type": "QuantitativeValue",
-                "value": "1",
-                "unitCode": "C62"
-              },
-              "eligibleQuantity": {
-                "@type": "QuantitativeValue",
-                "minValue": "5",
-                "unitCode": "C62"
-              }
-            },
-            "description": "غسيل عميق لجميع المكيفات وفحص مجاني لضغوط الفريون وكابستورات الإقلاع (70 ريال للجهاز عند طلب 5 مكيفات فأكثر)."
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "غسيل مكيف دولابي تجاري كبير"
-            },
-            "price": "130",
-            "priceCurrency": "SAR",
-            "seller": {
-              "@id": "https://sayyafac.com/#HVACBusiness"
-            },
-            "areaServed": {
-              "@id": "https://sayyafac.com/#place-taif"
-            },
-            "priceSpecification": {
-              "@type": "PriceSpecification",
-              "priceCurrency": "SAR",
-              "minPrice": "130",
-              "maxPrice": "180"
-            },
-            "description": "تنظيف المبخرات العمودية وفك الفلاتر وغسيل المكثف الخارجي بضغط مائي مرتفع (130 إلى 180 ريال)."
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "تنظيف وغسيل مكيف شباك"
-            },
-            "price": "60",
-            "priceCurrency": "SAR",
-            "seller": {
-              "@id": "https://sayyafac.com/#HVACBusiness"
-            },
-            "areaServed": {
-              "@id": "https://sayyafac.com/#place-taif"
-            },
-            "priceSpecification": {
-              "@type": "PriceSpecification",
-              "priceCurrency": "SAR",
-              "minPrice": "60",
-              "maxPrice": "90"
-            },
-            "description": "سحب المكيف من الجدار وغسيل عميق للرديتر والمروحة وقاعدة الجهاز وإعادة التثبيت (60 إلى 90 ريال)."
-          }
-        ]
-      }
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://sayyafac.com/cleaning/#faq",
-      "isPartOf": {
-        "@id": "https://sayyafac.com/cleaning/#webpage"
-      },
-      "about": {
-        "@id": "https://sayyafac.com/cleaning/#service"
-      },
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "هل يتم غسيل مكيف السبليت في مكانه أم يلزم فكه من الجدار؟",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "يتم غسيل مكيف السبليت بالكامل وهو مثبت على الجدار دون فكه. نستخدم غطاء حماية معلق (جراب تصريف متخصص) محكم الإغلاق ومزود بخرطوم تصريف مباشر إلى سطل خارجي، مع عزل كامل للوحة الإلكترونية، مما يضمن بقاء دهان الجدار وأثاث الغرفة والجبس جافاً ونظيفاً تماماً دون أي تسريب مياه."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "كم سعر تنظيف وغسيل المكيف في الطائف؟ وهل توجد خصومات للكميات؟",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "يبدأ سعر غسيل مكيف السبليت المفرد بالموقع من 80 إلى 120 ريال. وتوجد باقات توفير خاصة للشقق والفلل؛ فإذا كان لديك 3 مكيفات فأكثر تنخفض التكلفة لتتراوح بين 70 و85 ريالاً للمكيف الواحد شاملة غسيل الوحدتين الداخلية والخارجية وتسليك الصرف. كما نوفر خدمة غسيل مكيف الشباك بسعر 60 إلى 90 ريال."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "كيف تضمنون عدم تضرر دهان الجدار أو الأثاث أثناء ضخ الماء؟",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "نركب جراب غسيل معلق يحيط بهيكل المكيف بالكامل بإحكام ومزود بمجرى تصريف يقود المياه والأطيان إلى سطل خارجي فوراً. كما نضع مفارش بلاستيكية عازلة على الأثاث والباركيه أسفل المكيف لضمان عدم وصول أي رذاذ ماء للغرفة نهائياً."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "هل يمكن أن تتلف اللوحة الإلكترونية (الكرت) بسبب ماء الغسيل؟",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "قبل بدء تشغيل مضخة الماء، نقوم بعزل كارتة التحكم الكهربائية (PCB) وحساسات الحرارة بأكياس عازلة مشدودة بإحكام. نغسل زعانف المبخر ومروحة البلاور فقط، وتضمن صياف سلامة الدائرة الإلكترونية وتشغيل المكيف بنسبة 100%."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "ما الفرق بين تنظيف الفلاتر العادي وغسيل صياف العميق؟",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "تنظيف الفلاتر المنزلية يزيل الغبار السطحي الخفيف فقط؛ بينما الغسيل العميق يتضمن فك الوجه الخارجي، وضخ مياه بضغط محسوب داخل زعانف الألمنيوم لطرد الأتربة المتكلسة، وغسيل مروحة البلاور الأسطوانية لإعادة قوة الدفع، وتسليك حوض ومجرى الصرف، وغسيل المكثف الخارجي لتقليل استهلاك الكهرباء."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "ما هي أبرز العلامات التي تدل على حاجة المكيف إلى غسيل فوري؟",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "أبرز العلامات هي: ضعف اندفاع الهواء من المكيف رغم رفع سرعة المروحة، صدور رائحة رطوبة أو عفن عند بدء التشغيل، خروج رذاذ ماء أو تنقيط داخلي بسبب انسداد حوض الصرف بالوحل، وتراكم طبقة غبار رمادية سميكة على زعانف رديتر الوحدة الخارجية مما يرفع حرارة الكمبروسر ويفصل التبريد."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "كم يستغرق غسيل المكيف الواحد؟ ومتى يمكن تشغيله؟",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "يستغرق غسيل مكيف السبليت الواحد من 30 إلى 45 دقيقة شاملة فك الوجه، تركيب الجراب، غسيل الوحدتين الداخلية والخارجية، وتسليك الصرف والتعقيم. ويتم تجفيف الأجزاء وتشغيل المكيف مباشرة بحضورك للتأكد من برودته وقوة اندفاع الهواء."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "ما هي أوقات العمل وكيف يتم حجز موعد الغسيل؟",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "أوقات العمل الميداني للفرق الفنية هي من السبت إلى الخميس من 07:00 ص إلى 11:50 م، ويوم الجمعة من 02:00 م إلى 11:50 م. واستقبال الحجوزات والاستفسارات متاح على مدار 24 ساعة عبر الهاتف أو واتساب على الرقم 0538972324 مع تغطية شاملة لكافة أحياء الطائف وضواحيها."
-          }
-        }
-      ]
-    },
-    {
-      "@type": "BreadcrumbList",
-      "@id": "https://sayyafac.com/cleaning/#breadcrumb",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "الرئيسية",
-          "item": "https://sayyafac.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "دليل الخدمات",
-          "item": "https://sayyafac.com/services/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "تنظيف وغسيل مكيفات بالموقع",
-          "item": "https://sayyafac.com/cleaning/"
-        }
-      ]
-    }
-  ]
-}
-</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://sayyafac.com/#website","url":"https://sayyafac.com/","name":"صياف للتكييف","alternateName":"Sayyaf AC","description":"مركز صياف للتكييف الرسمي بالطائف: خدمات فك ونقل وتركيب وصيانة وتنظيف وتأسيس نحاس مكيفات سبليت ودولابي وشباك بضمان ميداني معتمد.","inLanguage":"ar-SA","publisher":{"@id":"https://sayyafac.com/#HVACBusiness"},"potentialAction":[{"@type":"CommunicateAction","name":"اتصال هاتفي مباشر لطلب الخدمة","description":"طلب الخدمة والحجز الميداني الفوري عبر الاتصال المباشر","target":"tel:+966538972324","recipient":{"@id":"https://sayyafac.com/#HVACBusiness"}},{"@type":"CommunicateAction","name":"مراسلة الدعم الفني والحجز عبر واتساب","description":"إرسال الموقع وحجز الموعد الفني عبر محادثة واتساب الفورية","target":"https://wa.me/966538972324","recipient":{"@id":"https://sayyafac.com/#HVACBusiness"}},{"@type":"ReserveAction","name":"حجز موعد خدمة تكييف ميدانية","description":"طلب معاينة أو حجز موعد صيانة أو تركيب مكيفات بالطائف","target":{"@type":"EntryPoint","urlTemplate":"https://wa.me/966538972324?text=طلب%20خدمة%20تكييف%20من%20موقع%20صياف","inLanguage":"ar-SA","actionPlatform":["http://schema.org/DesktopWebPlatform","http://schema.org/MobileWebPlatform"]},"result":{"@type":"Reservation","name":"حجز خدمة فك وتركيب تكييف"}}]},{"@type":"ItemPage","@id":"https://sayyafac.com/cleaning/#webpage","url":"https://sayyafac.com/cleaning/","name":"تنظيف وغسيل مكيفات سبليت ودولابي بالموقع في الطائف | صياف للتكييف","description":"تنظيف وغسيل مكيفات سبليت ودولابي بالموقع في الطائف بدون فك الجدار بواسطة أغطية حماية عازلة ومضخات ضغط مائي دقيقة وتعقيم المبخر والبلاور بضمان معتمد.","inLanguage":"ar-SA","isPartOf":{"@id":"https://sayyafac.com/#website"},"about":{"@id":"https://sayyafac.com/#HVACBusiness"},"mainEntity":{"@id":"https://sayyafac.com/cleaning/#service"},"breadcrumb":{"@id":"https://sayyafac.com/cleaning/#breadcrumb"}},{"@type":"City","@id":"https://sayyafac.com/#place-taif","name":"الطائف","alternateName":"Taif","sameAs":["https://www.wikidata.org/wiki/Q182640","https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81"]},{"@type":"HVACBusiness","@id":"https://sayyafac.com/#HVACBusiness","name":"صياف للتكييف","alternateName":"Sayyaf AC","url":"https://sayyafac.com/","logo":{"@type":"ImageObject","@id":"https://sayyafac.com/#logo","url":"https://sayyafac.com/assets/images/logo.png","contentUrl":"https://sayyafac.com/assets/images/logo.png","width":1120,"height":384,"caption":"شعار صياف للتكييف بالطائف","inLanguage":"ar-SA"},"image":"https://sayyafac.com/assets/images/install-after-aston-indoor.webp","description":"مركز متخصص في خدمات فك ونقل وتركيب وصيانة وتنظيف وتأسيس مكيفات سبليت ودولابي وشباك في مدينة الطائف وضواحيها بإشراف هندسي وضمان ميداني موثق.","founder":{"@id":"https://sayyafac.com/#abu-issa"},"telephone":"+966538972324","email":"info@sayyafac.com","priceRange":"SAR 50 - SAR 350","paymentAccepted":"Cash, Mada, Bank Transfer","currenciesAccepted":"SAR","hasMap":"https://maps.google.com/?q=21.256835196480665,40.408051642763986","address":{"@type":"PostalAddress","streetAddress":"شارع عور، حي أم العراد","addressLocality":"الطائف","addressRegion":"منطقة مكة المكرمة","postalCode":"26511","addressCountry":"SA"},"geo":{"@type":"GeoCoordinates","latitude":21.256835196480665,"longitude":40.408051642763986},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Saturday","Sunday","Monday","Tuesday","Wednesday","Thursday"],"opens":"07:00","closes":"23:50"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Friday"],"opens":"14:00","closes":"23:50"}],"areaServed":[{"@id":"https://sayyafac.com/#place-taif"},{"@type":"AdministrativeArea","name":"مخططات الوسام","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"حي شهار","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"حي السداد","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"حي الردف","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"حي الخالدية","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"حي أم العراد","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"حي قروى","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"حي مسرة","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"حي الأحباب","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"الحوية","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"الحلقة الشرقية","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"الحلقة الغربية","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"حي القيم","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"حي الفيصلية","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"حي الورود","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"حي النسيم","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"حي الجال","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"حي جبرة","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"حي السلامة","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"حي المثناة","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"حي العزيزية","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"حي شبرا","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"منطقة وادي وج","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"حي الرحاب","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"الهدا","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"الشفا","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"السيل الصغير","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"السيل الكبير","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}}],"knowsAbout":["فك وتركيب مكيفات سبليت بالطائف","صيانة وإصلاح مكيفات سبليت ودولابي","تنظيف وغسيل مكيفات بالموقع","تأسيس وتمديد شبكات نحاس مولر أمريكي","شحن وتعبئة فريون R410A و R22","تفريغ الفاكيوم بمضخات ثنائية المرحلة"],"sameAs":["https://www.openstreetmap.org/node/14354595098","https://www.instagram.com/sayyaf_ac","https://facebook.com/sayyafac.official","https://www.tiktok.com/@sayyaf_ac","https://www.pinterest.com/sayyafac/"],"hasOfferCatalog":{"@type":"OfferCatalog","@id":"https://sayyafac.com/#service-catalog","name":"دليل خدمات تكييف صياف بالطائف","itemListElement":[{"@type":"Offer","name":"خدمات فك ونقل وتركيب المكيفات","url":"https://sayyafac.com/","priceSpecification":{"@type":"PriceSpecification","priceCurrency":"SAR","minPrice":"100","maxPrice":"350"},"itemOffered":{"@type":"Service","@id":"https://sayyafac.com/#service-relocation","name":"فك وتركيب ونقل مكيفات بالطائف","url":"https://sayyafac.com/","provider":{"@id":"https://sayyafac.com/#HVACBusiness"}}},{"@type":"Offer","name":"فني تركيب مكيفات سبليت","url":"https://sayyafac.com/split-ac-installation-technician/","priceSpecification":{"@type":"PriceSpecification","priceCurrency":"SAR","minPrice":"90","maxPrice":"180"},"itemOffered":{"@type":"Service","@id":"https://sayyafac.com/split-ac-installation-technician/#service","name":"فني تركيب مكيفات سبليت بالطائف","url":"https://sayyafac.com/split-ac-installation-technician/","provider":{"@id":"https://sayyafac.com/#HVACBusiness"}}},{"@type":"Offer","name":"صيانة وتصليح مكيفات وتعبئة فريون","url":"https://sayyafac.com/maintenance/","priceSpecification":{"@type":"PriceSpecification","priceCurrency":"SAR","minPrice":"50","maxPrice":"220"},"itemOffered":{"@type":"Service","@id":"https://sayyafac.com/maintenance/#service","name":"صيانة وتصليح مكيفات وتعبئة فريون","url":"https://sayyafac.com/maintenance/","provider":{"@id":"https://sayyafac.com/#HVACBusiness"}}},{"@type":"Offer","name":"تنظيف وغسيل مكيفات بالموقع","url":"https://sayyafac.com/cleaning/","priceSpecification":{"@type":"PriceSpecification","priceCurrency":"SAR","minPrice":"60","maxPrice":"180"},"itemOffered":{"@type":"Service","@id":"https://sayyafac.com/cleaning/#service","name":"تنظيف وغسيل مكيفات بالطائف","url":"https://sayyafac.com/cleaning/","provider":{"@id":"https://sayyafac.com/#HVACBusiness"}}},{"@type":"Offer","name":"تأسيس وتمديد مواسير النحاس","url":"https://sayyafac.com/copper-piping/","priceSpecification":{"@type":"PriceSpecification","priceCurrency":"SAR","minPrice":"25","maxPrice":"60"},"itemOffered":{"@type":"Service","@id":"https://sayyafac.com/copper-piping/#service","name":"تأسيس وتمديد مواسير نحاس مكيفات بالطائف للفلل والمشاريع","url":"https://sayyafac.com/copper-piping/","provider":{"@id":"https://sayyafac.com/#HVACBusiness"}}}]},"contactPoint":{"@type":"ContactPoint","telephone":"+966538972324","contactType":"customer service","areaServed":{"@id":"https://sayyafac.com/#place-taif"},"availableLanguage":["Arabic"]},"potentialAction":[{"@type":"CommunicateAction","name":"اتصال هاتفي مباشر لطلب الخدمة","description":"طلب الخدمة والحجز الميداني الفوري عبر الاتصال المباشر","target":"tel:+966538972324","recipient":{"@id":"https://sayyafac.com/#HVACBusiness"}},{"@type":"CommunicateAction","name":"مراسلة الدعم الفني والحجز عبر واتساب","description":"إرسال الموقع وحجز الموعد الفني عبر محادثة واتساب الفورية","target":"https://wa.me/966538972324","recipient":{"@id":"https://sayyafac.com/#HVACBusiness"}},{"@type":"ReserveAction","name":"حجز موعد خدمة تكييف ميدانية","description":"طلب معاينة أو حجز موعد صيانة أو تركيب مكيفات بالطائف","target":{"@type":"EntryPoint","urlTemplate":"https://sayyafac.com/contact/","inLanguage":"ar-SA","actionPlatform":["http://schema.org/DesktopWebPlatform","http://schema.org/MobileWebPlatform"]},"result":{"@type":"Reservation","name":"تأكيد موعد الخدمة الميدانية"}}]},{"@type":"Person","@id":"https://sayyafac.com/#abu-issa","name":"الفني أبو عيسى","jobTitle":"كبير فنيي التكييف والتبريد والمشرف الميداني العام","url":"https://sayyafac.com/about/","description":"كبير فنيي التكييف والتبريد والمشرف الميداني العام في صياف للتكييف بالطائف، بخبرة تفوق 12 عاماً في تأسيس وتركيب وصيانة أنظمة التكييف بالمملكة العربية السعودية.","telephone":"+966538972324","address":{"@type":"PostalAddress","streetAddress":"شارع عور، حي أم العراد","addressLocality":"الطائف","addressRegion":"منطقة مكة المكرمة","postalCode":"26511","addressCountry":"SA"},"worksFor":{"@id":"https://sayyafac.com/#HVACBusiness"},"knowsAbout":["تأسيس وتمديد شبكات النحاس الأمريكي مولر","تركيب وتثبيت مكيفات سبليت ودولابي وشباك","تفريغ الفاكيوم بمضخات سحب الهواء ثنائية المرحلة","شحن وتعبئة فريون R410A و R22 بالميزان الإلكتروني","صيانة وتشخيص أعطال التكييف وكشف تهريب الغاز بالنيتروجين","غسيل وتنظيف المكيفات بالموقع وعزل اللوحات الإلكترونية PCB"]},{"@type":"Service","@id":"https://sayyafac.com/cleaning/#service","url":"https://sayyafac.com/cleaning/","name":"تنظيف وغسيل مكيفات بالطائف","serviceType":"تنظيف وغسيل مكيفات ","provider":{"@id":"https://sayyafac.com/#HVACBusiness"},"areaServed":{"@id":"https://sayyafac.com/#place-taif"},"description":"غسيل وتنظيف عميق لمكيفات السبليت في الموقع بدون فك الجدار بواسطة أغطية حماية عازلة ومضخات ضغط مائي محسوبة وتنظيف البلاور وحوض الصرف وتعقيم المبخر.","termsOfService":"ضمان سلامة الدوائر الإلكترونية والتشغيل الفوري بنسبة 100% ونظافة الغرفة والأثاث بدون أي رذاذ.","offers":{"@type":"AggregateOffer","priceCurrency":"SAR","lowPrice":"60","highPrice":"180","offerCount":"5"},"hasOfferCatalog":{"@type":"OfferCatalog","name":"باقات وأسعار تنظيف وغسيل المكيفات بالطائف","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"غسيل مكيف سبليت مفرد بالموقع"},"price":"80","priceCurrency":"SAR","seller":{"@id":"https://sayyafac.com/#HVACBusiness"},"areaServed":{"@id":"https://sayyafac.com/#place-taif"},"priceSpecification":{"@type":"PriceSpecification","priceCurrency":"SAR","minPrice":"80","maxPrice":"120"},"description":"غسيل شامل للوحدتين بجراب الحماية المعلق وتسليك الصرف وتعقيم طبي (80 إلى 120 ريال)."},{"@type":"Offer","itemOffered":{"@type":"Service","name":"باقة الشقق السكنية (3 إلى 4 مكيفات)"},"price":"75","priceCurrency":"SAR","seller":{"@id":"https://sayyafac.com/#HVACBusiness"},"areaServed":{"@id":"https://sayyafac.com/#place-taif"},"priceSpecification":{"@type":"UnitPriceSpecification","priceCurrency":"SAR","minPrice":"75","maxPrice":"85","unitText":"مكيف","referenceQuantity":{"@type":"QuantitativeValue","value":"1","unitCode":"C62"},"eligibleQuantity":{"@type":"QuantitativeValue","minValue":"3","maxValue":"4","unitCode":"C62"}},"description":"غسيل كامل للوحدات الداخلية والخارجية بجراب الحماية وتطهير مجاري الصرف (75 إلى 85 ريال للجهاز عند طلب 3 إلى 4 مكيفات)."},{"@type":"Offer","itemOffered":{"@type":"Service","name":"باقة الفلل والمباني (5 مكيفات فأكثر)"},"price":"70","priceCurrency":"SAR","seller":{"@id":"https://sayyafac.com/#HVACBusiness"},"areaServed":{"@id":"https://sayyafac.com/#place-taif"},"priceSpecification":{"@type":"UnitPriceSpecification","priceCurrency":"SAR","price":"70","unitText":"مكيف","referenceQuantity":{"@type":"QuantitativeValue","value":"1","unitCode":"C62"},"eligibleQuantity":{"@type":"QuantitativeValue","minValue":"5","unitCode":"C62"}},"description":"غسيل عميق لجميع المكيفات وفحص مجاني لضغوط الفريون وكابستورات الإقلاع (70 ريال للجهاز عند طلب 5 مكيفات فأكثر)."},{"@type":"Offer","itemOffered":{"@type":"Service","name":"غسيل مكيف دولابي تجاري كبير"},"price":"130","priceCurrency":"SAR","seller":{"@id":"https://sayyafac.com/#HVACBusiness"},"areaServed":{"@id":"https://sayyafac.com/#place-taif"},"priceSpecification":{"@type":"PriceSpecification","priceCurrency":"SAR","minPrice":"130","maxPrice":"180"},"description":"تنظيف المبخرات العمودية وفك الفلاتر وغسيل المكثف الخارجي بضغط مائي مرتفع (130 إلى 180 ريال)."},{"@type":"Offer","itemOffered":{"@type":"Service","name":"تنظيف وغسيل مكيف شباك"},"price":"60","priceCurrency":"SAR","seller":{"@id":"https://sayyafac.com/#HVACBusiness"},"areaServed":{"@id":"https://sayyafac.com/#place-taif"},"priceSpecification":{"@type":"PriceSpecification","priceCurrency":"SAR","minPrice":"60","maxPrice":"90"},"description":"سحب المكيف من الجدار وغسيل عميق للرديتر والمروحة وقاعدة الجهاز وإعادة التثبيت (60 إلى 90 ريال)."}]}},{"@type":"FAQPage","@id":"https://sayyafac.com/cleaning/#faq","isPartOf":{"@id":"https://sayyafac.com/cleaning/#webpage"},"about":{"@id":"https://sayyafac.com/cleaning/#service"},"mainEntity":[{"@type":"Question","name":"هل يتم غسيل مكيف السبليت في مكانه أم يلزم فكه من الجدار؟","acceptedAnswer":{"@type":"Answer","text":"يتم غسيل مكيف السبليت بالكامل وهو مثبت على الجدار دون فكه. نستخدم غطاء حماية معلق (جراب تصريف متخصص) محكم الإغلاق ومزود بخرطوم تصريف مباشر إلى سطل خارجي، مع عزل كامل للوحة الإلكترونية، مما يضمن بقاء دهان الجدار وأثاث الغرفة والجبس جافاً ونظيفاً تماماً دون أي تسريب مياه."}},{"@type":"Question","name":"كم سعر تنظيف وغسيل المكيف في الطائف؟ وهل توجد خصومات للكميات؟","acceptedAnswer":{"@type":"Answer","text":"يبدأ سعر غسيل مكيف السبليت المفرد بالموقع من 80 إلى 120 ريال. وتوجد باقات توفير خاصة للشقق والفلل؛ فإذا كان لديك 3 مكيفات فأكثر تنخفض التكلفة لتتراوح بين 70 و85 ريالاً للمكيف الواحد شاملة غسيل الوحدتين الداخلية والخارجية وتسليك الصرف. كما نوفر خدمة غسيل مكيف الشباك بسعر 60 إلى 90 ريال."}},{"@type":"Question","name":"كيف تضمنون عدم تضرر دهان الجدار أو الأثاث أثناء ضخ الماء؟","acceptedAnswer":{"@type":"Answer","text":"نركب جراب غسيل معلق يحيط بهيكل المكيف بالكامل بإحكام ومزود بمجرى تصريف يقود المياه والأطيان إلى سطل خارجي فوراً. كما نضع مفارش بلاستيكية عازلة على الأثاث والباركيه أسفل المكيف لضمان عدم وصول أي رذاذ ماء للغرفة نهائياً."}},{"@type":"Question","name":"هل يمكن أن تتلف اللوحة الإلكترونية (الكرت) بسبب ماء الغسيل؟","acceptedAnswer":{"@type":"Answer","text":"قبل بدء تشغيل مضخة الماء، نقوم بعزل كارتة التحكم الكهربائية (PCB) وحساسات الحرارة بأكياس عازلة مشدودة بإحكام. نغسل زعانف المبخر ومروحة البلاور فقط، وتضمن صياف سلامة الدائرة الإلكترونية وتشغيل المكيف بنسبة 100%."}},{"@type":"Question","name":"ما الفرق بين تنظيف الفلاتر العادي وغسيل صياف العميق؟","acceptedAnswer":{"@type":"Answer","text":"تنظيف الفلاتر المنزلية يزيل الغبار السطحي الخفيف فقط؛ بينما الغسيل العميق يتضمن فك الوجه الخارجي، وضخ مياه بضغط محسوب داخل زعانف الألمنيوم لطرد الأتربة المتكلسة، وغسيل مروحة البلاور الأسطوانية لإعادة قوة الدفع، وتسليك حوض ومجرى الصرف، وغسيل المكثف الخارجي لتقليل استهلاك الكهرباء."}},{"@type":"Question","name":"ما هي أبرز العلامات التي تدل على حاجة المكيف إلى غسيل فوري؟","acceptedAnswer":{"@type":"Answer","text":"أبرز العلامات هي: ضعف اندفاع الهواء من المكيف رغم رفع سرعة المروحة، صدور رائحة رطوبة أو عفن عند بدء التشغيل، خروج رذاذ ماء أو تنقيط داخلي بسبب انسداد حوض الصرف بالوحل، وتراكم طبقة غبار رمادية سميكة على زعانف رديتر الوحدة الخارجية مما يرفع حرارة الكمبروسر ويفصل التبريد."}},{"@type":"Question","name":"كم يستغرق غسيل المكيف الواحد؟ ومتى يمكن تشغيله؟","acceptedAnswer":{"@type":"Answer","text":"يستغرق غسيل مكيف السبليت الواحد من 30 إلى 45 دقيقة شاملة فك الوجه، تركيب الجراب، غسيل الوحدتين الداخلية والخارجية، وتسليك الصرف والتعقيم. ويتم تجفيف الأجزاء وتشغيل المكيف مباشرة بحضورك للتأكد من برودته وقوة اندفاع الهواء."}},{"@type":"Question","name":"ما هي أوقات العمل وكيف يتم حجز موعد الغسيل؟","acceptedAnswer":{"@type":"Answer","text":"أوقات العمل الميداني للفرق الفنية هي من السبت إلى الخميس من 07:00 ص إلى 11:50 م، ويوم الجمعة من 02:00 م إلى 11:50 م. واستقبال الحجوزات والاستفسارات متاح على مدار 24 ساعة عبر الهاتف أو واتساب على الرقم 0538972324 مع تغطية شاملة لكافة أحياء الطائف وضواحيها."}}]},{"@type":"BreadcrumbList","@id":"https://sayyafac.com/cleaning/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://sayyafac.com/"},{"@type":"ListItem","position":2,"name":"دليل الخدمات","item":"https://sayyafac.com/services/"},{"@type":"ListItem","position":3,"name":"تنظيف وغسيل مكيفات بالموقع","item":"https://sayyafac.com/cleaning/"}]}]}</script>
 </head>
 
 <body>
@@ -939,8 +86,7 @@
           <span class="sayyaf-ticker-item">🕒 <strong>أوقات العمل المعتمدة:</strong> السبت – الخميس 07:00 ص – 11:50 م |
             الجمعة 02:00 م – 11:50 م</span>
           <span class="sayyaf-ticker-divider">•</span>
-          <span class="sayyaf-ticker-item">📞 <strong>اتصال وواتساب مباشر:</strong> <a
-              href="tel:+966538972324">0538972324</a></span>
+          <span class="sayyaf-ticker-item">📞 <strong>اتصال وواتساب مباشر:</strong> <span>0538972324</span></span>
           <span class="sayyaf-ticker-divider">•</span>
           <span class="sayyaf-ticker-item">🛡️ <strong>ضمان نظافة وأمان:</strong> حماية تامة 100% للجدران والأثاث
             واللوحات الإلكترونية</span>
@@ -959,8 +105,8 @@
       <div class="sayyaf-nav-wrapper">
         <a href="/" class="sayyaf-brand-logo" aria-label="الرئيسية - صياف للتكييف">
           <picture>
-            <source media="(max-width: 991px)" srcset="/assets/images/logo-mobile.webp">
-            <img src="/assets/images/logo-pc.webp" alt="صياف للتكييف" width="76" height="60" class="sayyaf-logo-img">
+            <source media="(max-width: 991px)" srcset="/assets/images/logo-mobile-117.webp 1x, /assets/images/logo-mobile-234.webp 2x">
+            <img src="/assets/images/logo-pc-76.webp" srcset="/assets/images/logo-pc-76.webp 1x, /assets/images/logo-pc-152.webp 2x" alt="صياف للتكييف" width="76" height="60" class="sayyaf-logo-img">
           </picture>
         </a>
 
@@ -978,7 +124,7 @@
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
               stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path
-                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
             </svg>
             <span>0538972324</span>
           </a>
@@ -1007,10 +153,10 @@
 
   <!-- Mobile Navigation Drawer -->
   <div class="sayyaf-drawer-backdrop" aria-hidden="true"></div>
-  <aside class="sayyaf-drawer" aria-label="قائمة الجوال">
+  <aside class="sayyaf-drawer" aria-label="قائمة الجوال" aria-hidden="true" inert>
     <div class="sayyaf-drawer-header">
       <div class="sayyaf-brand-logo">
-        <img src="/assets/images/logo-mobile.webp" alt="صياف للتكييف" width="117" height="40"
+        <img src="/assets/images/logo-mobile-117.webp" srcset="/assets/images/logo-mobile-117.webp 1x, /assets/images/logo-mobile-234.webp 2x" loading="lazy" alt="صياف للتكييف" width="117" height="40"
           style="height: 38px; width: auto;">
       </div>
       <button type="button" class="sayyaf-drawer-close" aria-label="إغلاق القائمة">
@@ -1065,7 +211,7 @@
       <a href="tel:+966538972324" class="sayyaf-btn-lg sayyaf-btn-call" style="width: 100%;">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
           <path
-            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
         </svg>
         <span>اتصال: 0538972324</span>
       </a>
@@ -1101,7 +247,7 @@
               <a href="tel:+966538972324" class="sayyaf-btn-call hero-btn-item">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
                   <path
-                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
                 </svg>
                 <span>احجز موعد الغسيل: 0538972324</span>
               </a>
@@ -1192,7 +338,7 @@
     </section>
 
     <!-- Energy Efficiency & Air Quality Callout -->
-    <section class="sayyaf-section" style="padding-top: 1.5rem; padding-bottom: 1.5rem;">
+    <section class="sayyaf-section cv-auto" style="padding-top: 1.5rem; padding-bottom: 1.5rem;">
       <div class="container">
         <div class="price-note-box"
           style="border-right-color: #16a34a; background-color: #f0fdf4; padding: 1.5rem; border-radius: var(--radius-md);">
@@ -1214,7 +360,7 @@
     </section>
 
     <!-- Realistic 4-Step Cleaning Process -->
-    <section class="sayyaf-section bg-subtle">
+    <section class="sayyaf-section cv-auto bg-subtle">
       <div class="container">
         <div class="section-head">
           <span class="section-tag">طريقة العمل في موقعك</span>
@@ -1542,7 +688,7 @@
             <span>مرر الجدول أفقياً للاطلاع على كامل التفاصيل الفنية والأسعار</span>
           </div>
 
-          <div class="hvac-price-table-container">
+          <div class="hvac-price-table-container cv-auto">
             <table class="hvac-price-table">
               <thead>
                 <tr>
@@ -1625,7 +771,7 @@
     </section>
 
     <!-- Realistic Duration Timeline -->
-    <section class="sayyaf-section bg-subtle" style="border-top: 1px solid var(--color-border);">
+    <section class="sayyaf-section cv-auto bg-subtle" style="border-top: 1px solid var(--color-border);">
       <div class="container">
         <div class="section-head">
           <span class="section-tag">الجدول الزمني الميداني</span>
@@ -1664,7 +810,7 @@
     </section>
 
     <!-- Detailed Cleaning Warranty Terms -->
-    <section class="sayyaf-section">
+    <section class="sayyaf-section cv-auto">
       <div class="container">
         <div class="section-head">
           <span class="section-tag">ضمان الأمان والنظافة</span>
@@ -1761,7 +907,7 @@
     </section>
 
     <!-- Customer Cleaning Fears & Guarantees -->
-    <section class="sayyaf-section bg-subtle" style="border-top: 1px solid var(--color-border);">
+    <section class="sayyaf-section cv-auto bg-subtle" style="border-top: 1px solid var(--color-border);">
       <div class="container">
         <div class="section-head">
           <span class="section-tag">إزالة مخاوف الغسيل</span>
@@ -1846,7 +992,7 @@
     </section>
 
     <!-- Authentic Cleaning Advantages -->
-    <section class="sayyaf-section">
+    <section class="sayyaf-section cv-auto">
       <div class="container">
         <div class="section-head">
           <span class="section-tag">معايير النظافة والأمان</span>
@@ -1941,7 +1087,7 @@
     </section>
 
     <!-- Taif Coverage Districts (Customer Voice) -->
-    <section class="sayyaf-section bg-subtle" style="border-top: 1px solid var(--color-border);">
+    <section class="sayyaf-section cv-auto bg-subtle" style="border-top: 1px solid var(--color-border);">
       <div class="container">
         <div class="districts-title-group">
           <span class="section-tag">التغطية والوصول الميداني</span>
@@ -1950,7 +1096,7 @@
             بجميع أحياء وضواحي الطائف:</p>
         </div>
 
-        <div class="taif-sectors-grid">
+        <div class="taif-sectors-grid cv-auto">
           <!-- Sector 1: South & West Taif (Residential & New Construction) -->
           <div class="taif-sector-card">
             <div class="taif-sector-header">
@@ -1962,16 +1108,16 @@
               ومروحة البلاور، وحماية تامة للدوائر الإلكترونية.
             </p>
             <div class="taif-sector-chips">
-              <div class="taif-district-chip">مخططات الوسام (1، 2، 3)</div>
-              <div class="taif-district-chip">حي شهار</div>
-              <div class="taif-district-chip">حي السداد والرحاب</div>
-              <div class="taif-district-chip">حي الردف</div>
-              <div class="taif-district-chip">حي الخالدية</div>
-              <div class="taif-district-chip">حي قروى</div>
-              <div class="taif-district-chip">حي مسرة</div>
-              <div class="taif-district-chip">حي الأحباب</div>
-              <div class="taif-district-chip">حي أم العراد (المقر الميداني)</div>
-              <div class="taif-district-chip">شارع عور</div>
+              <div class="taif-district-chip" role="button" tabindex="0">مخططات الوسام (1، 2، 3)</div>
+              <div class="taif-district-chip" role="button" tabindex="0">حي شهار</div>
+              <div class="taif-district-chip" role="button" tabindex="0">حي السداد والرحاب</div>
+              <div class="taif-district-chip" role="button" tabindex="0">حي الردف</div>
+              <div class="taif-district-chip" role="button" tabindex="0">حي الخالدية</div>
+              <div class="taif-district-chip" role="button" tabindex="0">حي قروى</div>
+              <div class="taif-district-chip" role="button" tabindex="0">حي مسرة</div>
+              <div class="taif-district-chip" role="button" tabindex="0">حي الأحباب</div>
+              <div class="taif-district-chip" role="button" tabindex="0">حي أم العراد (المقر الميداني)</div>
+              <div class="taif-district-chip" role="button" tabindex="0">شارع عور</div>
             </div>
           </div>
 
@@ -1986,15 +1132,15 @@
               الصرف، وباقات خصم للكميات في الحوية ومخططاتها.
             </p>
             <div class="taif-sector-chips">
-              <div class="taif-district-chip">الحوية ومخططاتها</div>
-              <div class="taif-district-chip">الحلقة الشرقية</div>
-              <div class="taif-district-chip">الحلقة الغربية</div>
-              <div class="taif-district-chip">حي القيم (الأعلى والأسفل)</div>
-              <div class="taif-district-chip">حي الفيصلية ومخطط البيعة</div>
-              <div class="taif-district-chip">حي الورود</div>
-              <div class="taif-district-chip">حي النسيم</div>
-              <div class="taif-district-chip">حي الجال</div>
-              <div class="taif-district-chip">حي جبرة</div>
+              <div class="taif-district-chip" role="button" tabindex="0">الحوية ومخططاتها</div>
+              <div class="taif-district-chip" role="button" tabindex="0">الحلقة الشرقية</div>
+              <div class="taif-district-chip" role="button" tabindex="0">الحلقة الغربية</div>
+              <div class="taif-district-chip" role="button" tabindex="0">حي القيم (الأعلى والأسفل)</div>
+              <div class="taif-district-chip" role="button" tabindex="0">حي الفيصلية ومخطط البيعة</div>
+              <div class="taif-district-chip" role="button" tabindex="0">حي الورود</div>
+              <div class="taif-district-chip" role="button" tabindex="0">حي النسيم</div>
+              <div class="taif-district-chip" role="button" tabindex="0">حي الجال</div>
+              <div class="taif-district-chip" role="button" tabindex="0">حي جبرة</div>
             </div>
           </div>
 
@@ -2009,11 +1155,11 @@
               التكثيف، وغسيل المكثفات الخارجية لتخفيض فاتورة الكهرباء.
             </p>
             <div class="taif-sector-chips">
-              <div class="taif-district-chip">حي السلامة</div>
-              <div class="taif-district-chip">حي المثناة</div>
-              <div class="taif-district-chip">حي العزيزية</div>
-              <div class="taif-district-chip">حي شبرا</div>
-              <div class="taif-district-chip">منطقة وادي وج</div>
+              <div class="taif-district-chip" role="button" tabindex="0">حي السلامة</div>
+              <div class="taif-district-chip" role="button" tabindex="0">حي المثناة</div>
+              <div class="taif-district-chip" role="button" tabindex="0">حي العزيزية</div>
+              <div class="taif-district-chip" role="button" tabindex="0">حي شبرا</div>
+              <div class="taif-district-chip" role="button" tabindex="0">منطقة وادي وج</div>
             </div>
           </div>
 
@@ -2028,10 +1174,10 @@
               من الأملاح، وضمان نقاء الهواء وكفاءة التدفئة والتبريد.
             </p>
             <div class="taif-sector-chips">
-              <div class="taif-district-chip">الهدا والمصايف</div>
-              <div class="taif-district-chip">الشفا والمرتفعات</div>
-              <div class="taif-district-chip">السيل الصغير</div>
-              <div class="taif-district-chip">السيل الكبير</div>
+              <div class="taif-district-chip" role="button" tabindex="0">الهدا والمصايف</div>
+              <div class="taif-district-chip" role="button" tabindex="0">الشفا والمرتفعات</div>
+              <div class="taif-district-chip" role="button" tabindex="0">السيل الصغير</div>
+              <div class="taif-district-chip" role="button" tabindex="0">السيل الكبير</div>
             </div>
           </div>
         </div>
@@ -2039,7 +1185,7 @@
     </section>
 
     <!-- Sister Services Cross-Links -->
-    <section class="sayyaf-section">
+    <section class="sayyaf-section cv-auto">
       <div class="container">
         <div class="section-head">
           <span class="section-tag">خدمات صياف المتكاملة</span>
@@ -2093,7 +1239,7 @@
     </section>
 
     <!-- Field Proof Showcase -->
-    <section class="sayyaf-section bg-subtle" style="border-top: 1px solid var(--color-border);">
+    <section class="sayyaf-section cv-auto bg-subtle" style="border-top: 1px solid var(--color-border);">
       <div class="container">
         <div class="section-head">
           <span class="section-tag">توثيق الغسيل والتعقيم الميداني</span>
@@ -2101,10 +1247,10 @@
           <p class="section-subtitle">لقطات من مواقع عملنا بعد الانتهاء من غسيل الوحدات الداخلية والخارجية مع الحفاظ التام على نظافة المكان:</p>
         </div>
 
-        <div class="hvac-showcase-grid">
+        <div class="hvac-showcase-grid cv-auto">
           <div class="hvac-showcase-card">
             <div class="hvac-showcase-card-img">
-              <img src="/assets/images/install-after-aston-indoor.webp"
+              <img src="/assets/images/install-after-aston-indoor.webp" srcset="/assets/images/install-after-aston-indoor-480w.webp 480w, /assets/images/install-after-aston-indoor-800w.webp 800w, /assets/images/install-after-aston-indoor.webp 1200w" sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 991px) 50vw, 380px"
                 alt="وحدة مكيف سبليت داخلية بعد الغسيل والتعقيم الكامل بالموقع في الطائف" width="1200" height="900" loading="lazy">
             </div>
             <div class="hvac-showcase-content">
@@ -2116,7 +1262,7 @@
 
           <div class="hvac-showcase-card">
             <div class="hvac-showcase-card-img">
-              <img src="/assets/images/install-aston-outdoor-facade.webp"
+              <img src="/assets/images/install-aston-outdoor-facade.webp" srcset="/assets/images/install-aston-outdoor-facade-480w.webp 480w, /assets/images/install-aston-outdoor-facade-800w.webp 800w, /assets/images/install-aston-outdoor-facade.webp 1200w" sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 991px) 50vw, 380px"
                 alt="وحدة مكيف خارجية على واجهة مبنى بالطائف بعد الغسيل وإزالة الأتربة" width="1200" height="900" loading="lazy">
             </div>
             <div class="hvac-showcase-content">
@@ -2130,14 +1276,14 @@
     </section>
 
     <!-- Chunk-Ready FAQs -->
-    <section class="sayyaf-section" style="border-top: 1px solid var(--color-border);">
+    <section class="sayyaf-section cv-auto" style="border-top: 1px solid var(--color-border);">
       <div class="container">
         <div class="section-head">
           <span class="section-tag">إجابات فنية مباشرة</span>
           <h2 class="section-title">أسئلة شائعة حول غسيل وتنظيف المكيفات بالطائف</h2>
         </div>
 
-        <div class="sayyaf-faq-accordion">
+        <div class="sayyaf-faq-accordion cv-auto">
           <!-- FAQ 1 -->
           <details class="sayyaf-faq-item" open>
             <summary class="sayyaf-faq-summary">
@@ -2281,7 +1427,7 @@
     </section>
 
     <!-- Topic Cluster Educational Guide Callout -->
-    <section class="sayyaf-section" style="padding-top: 0; padding-bottom: 2rem;">
+    <section class="sayyaf-section cv-auto" style="padding-top: 0; padding-bottom: 2rem;">
       <div class="container">
         <div class="topic-cluster-card">
           <div class="topic-cluster-content">
@@ -2310,7 +1456,7 @@
     </section>
 
     <!-- Bottom CTA Bar -->
-    <section class="sayyaf-section" style="text-align: center;">
+    <section class="sayyaf-section cv-auto" style="text-align: center;">
       <div class="container" style="max-width: 740px;">
         <span class="section-tag">خدمة سريعة في الطائف</span>
         <h2 class="section-title">هل يعاني مكيفك من ضعف التبريد أو صدور روائح كريهة؟</h2>
@@ -2346,7 +1492,7 @@
         <!-- Col 1: Brand & About -->
         <div>
           <div style="margin-bottom: 1.25rem;">
-            <img src="/assets/images/logo-footer.webp" alt="صياف للتكييف" width="160" height="55"
+            <img src="/assets/images/logo-footer-160.webp" srcset="/assets/images/logo-footer-160.webp 1x, /assets/images/logo-footer-320.webp 2x" loading="lazy" alt="صياف للتكييف" width="160" height="55"
               style="height: 50px; width: auto;">
           </div>
           <p style="color: #94a3b8; font-size: 0.92rem; line-height: 1.7; margin-bottom: 1.5rem;">
@@ -2440,7 +1586,7 @@
             <div class="footer-contact-row">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
                 <path
-                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
               </svg>
               <span>الهاتف المباشر: <a href="tel:+966538972324"
                   style="color: #38bdf8; font-weight: 700;">0538972324</a></span>
@@ -2461,8 +1607,8 @@
                 <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
                 <polyline points="22,6 12,13 2,6"></polyline>
               </svg>
-              <span>البريد الإلكتروني: <a href="mailto:info@sayyafac.com"
-                  style="color: #38bdf8;">info@sayyafac.com</a></span>
+              <!--email_off--><span>البريد الإلكتروني: <a href="mailto:info@sayyafac.com"
+                  style="color: #38bdf8;">info@sayyafac.com</a></span><!--/email_off-->
             </div>
             <div class="footer-contact-row">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
@@ -2488,7 +1634,7 @@
     <a href="tel:+966538972324" class="mobile-sticky-btn btn-call">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
         <path
-          d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+          d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
       </svg>
       <span>اتصال مباشر</span>
     </a>
@@ -2502,7 +1648,7 @@
     </a>
   </div>
 
-  <script src="/assets/js/main.js?v=20261125" defer></script>
+  <script src="/assets/js/main.min.js?v=20261126" defer></script>
 </body>
 
 </html>
