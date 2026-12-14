@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0b3b60">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <title>حاسبة ودليل اختيار حجم المكيف المناسب لغرفتك في الطائف بالطن والـ BTU | صياف للتكييف</title>
+  <meta name="description"
+    content="احسب مقاس المكيف المناسب لغرفتك أو مجلسك في الطائف بدقة مع حاسبة BTU الفورية، وجدول مقاسات النحاس والقواطع (12 إلى 60 ألف وحدة) لمتغيرات الهدا وشهار والحوية.">
+  <link rel="canonical" href="https://sayyafac.com/articles/ac-size-btu-calculator/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ar_SA">
+  <meta property="og:site_name" content="صياف للتكييف">
+  <meta property="og:title" content="حاسبة ودليل اختيار حجم المكيف المناسب لغرفتك في الطائف | صياف للتكييف">
+  <meta property="og:description"
+    content="كم طن مكيف أحتاج لغرفتي؟ أدخل طول وعرض الغرفة وحي الطائف لتحصل فوراً على سعة الـ BTU ومقاس مواسير النحاس وقاطع الكهرباء المطلوب.">
+  <meta property="og:url" content="https://sayyafac.com/articles/ac-size-btu-calculator/">
+  <meta property="og:image" content="https://sayyafac.com/assets/images/ac-room-sizing-taif-majlis.webp">
+  <meta property="og:image:secure_url" content="https://sayyafac.com/assets/images/ac-room-sizing-taif-majlis.webp">
+  <meta property="og:image:type" content="image/webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="675">
+  <meta property="article:published_time" content="2026-12-14T05:30:00+03:00">
+  <meta property="article:modified_time" content="2026-12-14T05:30:00+03:00">
+  <meta property="article:author" content="الفني أبو عيسى">
+  <meta property="article:section" content="تأسيس وتركيب المكيفات">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="حاسبة ودليل اختيار حجم المكيف المناسب لغرفتك في الطائف | صياف للتكييف">
+  <meta name="twitter:description"
+    content="أداة فورية لحساب طن المكيف (BTU)، قطر مواسير النحاس، وقاطع الكهرباء لغرف النوم والصالات والمجالس في الطائف.">
+  <meta name="twitter:image" content="https://sayyafac.com/assets/images/ac-room-sizing-taif-majlis.webp">
+
+  <!-- Favicon & PWA -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <!-- Preload Critical LCP & Font -->
+  <link rel="preload" href="/assets/images/ac-room-sizing-taif-majlis-480w.webp" as="image" imagesrcset="/assets/images/ac-room-sizing-taif-majlis-480w.webp 480w, /assets/images/ac-room-sizing-taif-majlis-800w.webp 800w, /assets/images/ac-room-sizing-taif-majlis.webp 1200w" imagesizes="(max-width: 820px) calc(100vw - 40px), 780px" fetchpriority="high">
+  <link rel="preload" href="/assets/fonts/cairo-v35-arabic-700.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Stylesheets (ZERO CSS @import) -->
+  <style>@font-face{font-family:Cairo;font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/cairo-v35-arabic-700.woff2) format("woff2");unicode-range:U+0600-06FF,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE80-FEFC}@font-face{font-family:Cairo;font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/cairo-v35-arabic-700.woff2) format("woff2");unicode-range:U+0600-06FF,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE80-FEFC}@font-face{font-family:Cairo;font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/cairo-v35-arabic-700.woff2) format("woff2");unicode-range:U+0600-06FF,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE80-FEFC}@font-face{font-family:Cairo;font-style:normal;font-weight:800;font-display:swap;src:url(/assets/fonts/cairo-v35-arabic-700.woff2) format("woff2");unicode-range:U+0600-06FF,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE80-FEFC}</style>
+  <link rel="stylesheet" href="/assets/css/content.min.css?v=20261126">
+  <link rel="stylesheet" href="/assets/css/calculators.min.css?v=20261214">
+
+  <!-- Connected Entity Graph Schema (@graph) -->
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://sayyafac.com/#website","url":"https://sayyafac.com/","name":"صياف للتكييف","alternateName":"Sayyaf AC","description":"مركز صياف للتكييف الرسمي بالطائف: خدمات فك ونقل وتركيب وصيانة وتنظيف وتأسيس نحاس مكيفات سبليت ودولابي وشباك بضمان ميداني معتمد.","inLanguage":"ar-SA","publisher":{"@id":"https://sayyafac.com/#HVACBusiness"}},{"@type":"WebPage","@id":"https://sayyafac.com/articles/ac-size-btu-calculator/#webpage","url":"https://sayyafac.com/articles/ac-size-btu-calculator/","name":"حاسبة ودليل اختيار حجم المكيف المناسب لغرفتك في الطائف بالطن والـ BTU | صياف للتكييف","description":"حاسبة تفاعلية دقيقة لاختيار سعة المكيف المناسب (1 إلى 5 طن) ومقاس مواسير النحاس وقاطع الكهرباء وفق مناخ أحياء الطائف وتوزيع الأحمال الحرارية.","datePublished":"2026-12-14T05:30:00+03:00","dateModified":"2026-12-14T05:30:00+03:00","primaryImageOfPage":{"@type":"ImageObject","url":"https://sayyafac.com/assets/images/ac-room-sizing-taif-majlis.webp","width":1200,"height":675},"inLanguage":"ar-SA","isPartOf":{"@id":"https://sayyafac.com/#website"},"about":{"@id":"https://sayyafac.com/#HVACBusiness"},"mainEntity":{"@id":"https://sayyafac.com/articles/ac-size-btu-calculator/#article"},"breadcrumb":{"@id":"https://sayyafac.com/articles/ac-size-btu-calculator/#breadcrumb"}},{"@type":"City","@id":"https://sayyafac.com/#place-taif","name":"الطائف","alternateName":"Taif","sameAs":["https://www.wikidata.org/wiki/Q182640","https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81"]},{"@type":"HVACBusiness","@id":"https://sayyafac.com/#HVACBusiness","name":"صياف للتكييف","alternateName":"Sayyaf AC","url":"https://sayyafac.com/","logo":{"@type":"ImageObject","@id":"https://sayyafac.com/#logo","url":"https://sayyafac.com/assets/images/logo.png","contentUrl":"https://sayyafac.com/assets/images/logo.png","width":1120,"height":384,"caption":"شعار صياف للتكييف بالطائف","inLanguage":"ar-SA"},"image":"https://sayyafac.com/assets/images/install-after-aston-indoor.webp","description":"مركز متخصص في خدمات فك ونقل وتركيب وصيانة وتنظيف وتأسيس مكيفات سبليت ودولابي وشباك في مدينة الطائف وضواحيها بإشراف هندسي وضمان ميداني موثق.","founder":{"@id":"https://sayyafac.com/#abu-issa"},"telephone":"+966538972324","email":"info@sayyafac.com","priceRange":"SAR 50 - SAR 350","paymentAccepted":"Cash, Mada, Bank Transfer","currenciesAccepted":"SAR","hasMap":"https://maps.google.com/?q=21.256835196480665,40.408051642763986","address":{"@type":"PostalAddress","streetAddress":"شارع عور، حي أم العراد","addressLocality":"الطائف","addressRegion":"منطقة مكة المكرمة","postalCode":"26511","addressCountry":"SA"},"geo":{"@type":"GeoCoordinates","latitude":21.256835196480665,"longitude":40.408051642763986},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Saturday","Sunday","Monday","Tuesday","Wednesday","Thursday"],"opens":"07:00","closes":"23:50"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Friday"],"opens":"14:00","closes":"23:50"}],"areaServed":[{"@id":"https://sayyafac.com/#place-taif"},{"@type":"AdministrativeArea","name":"مخططات الوسام","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"حي شهار","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"حي السداد","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"حي الردف","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"حي الخالدية","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"حي أم العراد","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"حي قروى","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"حي مسرة","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"حي الأحباب","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"الحوية","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"الحلقة الشرقية","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"الحلقة الغربية","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"حي القيم","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"حي الفيصلية","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"حي الورود","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"حي النسيم","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"حي الجال","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"حي جبرة","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"حي السلامة","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"حي المثناة","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"حي العزيزية","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"حي شبرا","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"منطقة وادي وج","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"حي الرحاب","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"الهدا","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"الشفا","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"السيل الصغير","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}},{"@type":"AdministrativeArea","name":"السيل الكبير","containedInPlace":{"@id":"https://sayyafac.com/#place-taif"}}],"knowsAbout":["فك وتركيب مكيفات سبليت بالطائف","صيانة وإصلاح مكيفات سبليت ودولابي","تنظيف وغسيل مكيفات بالموقع","تأسيس وتمديد شبكات نحاس مولر أمريكي","شحن وتعبئة فريون R410A و R22","تفريغ الفاكيوم بمضخات ثنائية المرحلة"],"sameAs":["https://www.openstreetmap.org/node/14354595098","https://www.instagram.com/sayyaf_ac","https://facebook.com/sayyafac.official","https://www.tiktok.com/@sayyaf_ac","https://www.pinterest.com/sayyafac/"],"hasOfferCatalog":{"@type":"OfferCatalog","@id":"https://sayyafac.com/#service-catalog","name":"دليل خدمات تكييف صياف بالطائف","itemListElement":[{"@type":"Offer","name":"خدمات فك ونقل وتركيب المكيفات","url":"https://sayyafac.com/","priceSpecification":{"@type":"PriceSpecification","priceCurrency":"SAR","minPrice":"100","maxPrice":"350"},"itemOffered":{"@type":"Service","@id":"https://sayyafac.com/#service-relocation","name":"فك وتركيب ونقل مكيفات بالطائف","url":"https://sayyafac.com/","provider":{"@id":"https://sayyafac.com/#HVACBusiness"}}},{"@type":"Offer","name":"فني تركيب مكيفات سبليت","url":"https://sayyafac.com/split-ac-installation-technician/","priceSpecification":{"@type":"PriceSpecification","priceCurrency":"SAR","minPrice":"90","maxPrice":"180"},"itemOffered":{"@type":"Service","@id":"https://sayyafac.com/split-ac-installation-technician/#service","name":"فني تركيب مكيفات سبليت بالطائف","url":"https://sayyafac.com/split-ac-installation-technician/","provider":{"@id":"https://sayyafac.com/#HVACBusiness"}}},{"@type":"Offer","name":"صيانة وتصليح مكيفات وتعبئة فريون","url":"https://sayyafac.com/maintenance/","priceSpecification":{"@type":"PriceSpecification","priceCurrency":"SAR","minPrice":"50","maxPrice":"220"},"itemOffered":{"@type":"Service","@id":"https://sayyafac.com/maintenance/#service","name":"صيانة وتصليح مكيفات وتعبئة فريون","url":"https://sayyafac.com/maintenance/","provider":{"@id":"https://sayyafac.com/#HVACBusiness"}}},{"@type":"Offer","name":"تنظيف وغسيل مكيفات بالموقع","url":"https://sayyafac.com/cleaning/","priceSpecification":{"@type":"PriceSpecification","priceCurrency":"SAR","minPrice":"60","maxPrice":"180"},"itemOffered":{"@type":"Service","@id":"https://sayyafac.com/cleaning/#service","name":"تنظيف وغسيل مكيفات بالطائف","url":"https://sayyafac.com/cleaning/","provider":{"@id":"https://sayyafac.com/#HVACBusiness"}}},{"@type":"Offer","name":"تأسيس وتمديد مواسير النحاس","url":"https://sayyafac.com/copper-piping/","priceSpecification":{"@type":"PriceSpecification","priceCurrency":"SAR","minPrice":"25","maxPrice":"60"},"itemOffered":{"@type":"Service","@id":"https://sayyafac.com/copper-piping/#service","name":"تأسيس وتمديد مواسير نحاس مكيفات بالطائف للفلل والمشاريع","url":"https://sayyafac.com/copper-piping/","provider":{"@id":"https://sayyafac.com/#HVACBusiness"}}}]},"contactPoint":{"@type":"ContactPoint","telephone":"+966538972324","contactType":"customer service","areaServed":{"@id":"https://sayyafac.com/#place-taif"},"availableLanguage":["Arabic"]},"potentialAction":[{"@type":"CommunicateAction","name":"اتصال هاتفي مباشر لطلب الخدمة","description":"طلب الخدمة والحجز الميداني الفوري عبر الاتصال المباشر","target":"tel:+966538972324","recipient":{"@id":"https://sayyafac.com/#HVACBusiness"}},{"@type":"CommunicateAction","name":"مراسلة الدعم الفني والحجز عبر واتساب","description":"إرسال الموقع وحجز الموعد الفني عبر محادثة واتساب الفورية","target":"https://wa.me/966538972324","recipient":{"@id":"https://sayyafac.com/#HVACBusiness"}},{"@type":"ReserveAction","name":"حجز موعد خدمة تكييف ميدانية","description":"طلب معاينة أو حجز موعد صيانة أو تركيب مكيفات بالطائف","target":{"@type":"EntryPoint","urlTemplate":"https://sayyafac.com/contact/","inLanguage":"ar-SA","actionPlatform":["http://schema.org/DesktopWebPlatform","http://schema.org/MobileWebPlatform"]},"result":{"@type":"Reservation","name":"تأكيد موعد الخدمة الميدانية"}}]},{"@type":"Person","@id":"https://sayyafac.com/#abu-issa","name":"الفني أبو عيسى","jobTitle":"كبير فنيي التكييف والتبريد والمشرف الميداني العام","url":"https://sayyafac.com/about/","description":"كبير فنيي التكييف والتبريد والمشرف الميداني العام في صياف للتكييف بالطائف، بخبرة تفوق 12 عاماً في تأسيس وتركيب وصيانة أنظمة التكييف بالمملكة العربية السعودية.","telephone":"+966538972324","address":{"@type":"PostalAddress","streetAddress":"شارع عور، حي أم العراد","addressLocality":"الطائف","addressRegion":"منطقة مكة المكرمة","postalCode":"26511","addressCountry":"SA"},"worksFor":{"@id":"https://sayyafac.com/#HVACBusiness"},"knowsAbout":["تأسيس وتمديد شبكات النحاس الأمريكي مولر","تركيب وتثبيت مكيفات سبليت ودولابي وشباك","تفريغ الفاكيوم بمضخات سحب الهواء ثنائية المرحلة","شحن وتعبئة فريون R410A و R22 بالميزان الإلكتروني","صيانة وتشخيص أعطال التكييف وكشف تهريب الغاز بالنيتروجين","غسيل وتنظيف المكيفات بالموقع وعزل اللوحات الإلكترونية PCB"]},{"@type":"Article","@id":"https://sayyafac.com/articles/ac-size-btu-calculator/#article","headline":"كم طن مكيف أحتاج لغرفتي؟ حاسبة ودليل اختيار حجم المكيف المناسب بالـ BTU ومقاسات النحاس بالطائف","description":"حاسبة دقيقة ودليل عملي لحساب سعة التكييف بالوحدة الحرارية والطن، ومطابقة أقطار مواسير النحاس وسماكتها وسعة القاطع الكهربائي لغرف النوم والصالات والمجالس في مناخ الطائف.","image":["https://sayyafac.com/assets/images/ac-room-sizing-taif-majlis.webp","https://sayyafac.com/assets/images/install-aston-cantilever-bracket.webp"],"datePublished":"2026-12-14T05:30:00+03:00","dateModified":"2026-12-14T05:30:00+03:00","inLanguage":"ar-SA","keywords":"كم طن مكيف أحتاج لغرفتي، حاسبة حجم المكيف بالمتر، جدول مقاسات المكيفات BTU، مقاس مواسير نحاس المكيف، تأسيس مكيفات الطائف","mainEntityOfPage":{"@id":"https://sayyafac.com/articles/ac-size-btu-calculator/#webpage"},"isPartOf":{"@id":"https://sayyafac.com/articles/ac-size-btu-calculator/#webpage"},"articleSection":"تأسيس وتركيب المكيفات","speakable":{"@type":"SpeakableSpecification","cssSelector":[".article-header h1",".article-prose > p:first-of-type"]},"author":{"@id":"https://sayyafac.com/#abu-issa"},"publisher":{"@id":"https://sayyafac.com/#HVACBusiness"},"about":[{"@type":"Thing","name":"تكييف الهواء","alternateName":"Air conditioning","sameAs":["https://www.wikidata.org/wiki/Q173725","https://ar.wikipedia.org/wiki/%D8%AA%D9%83%D9%8A%D9%8A%D9%81_%D8%A7%D9%84%D9%87%D9%88%D8%A7%D8%A1"]},{"@type":"Thing","name":"وحدة حرارية بريطانية","alternateName":"British thermal unit","sameAs":["https://www.wikidata.org/wiki/Q211580","https://ar.wikipedia.org/wiki/%D9%88%D8%AD%D8%AF%D8%A9_%D8%AD%D8%B1%D8%A7%D8%B1%D9%8A%D8%A9_%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A9"]}],"mentions":[{"@type":"Thing","name":"طن تبريد","alternateName":"Ton of refrigeration","sameAs":["https://www.wikidata.org/wiki/Q1860953","https://ar.wikipedia.org/wiki/%D8%B7%D9%86_%D8%AA%D8%A8%D8%B1%D9%8A%D8%AF"]},{"@type":"City","name":"الطائف","alternateName":"Taif","sameAs":["https://www.wikidata.org/wiki/Q182640","https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81"]}]},{"@type":"FAQPage","@id":"https://sayyafac.com/articles/ac-size-btu-calculator/#faq","isPartOf":{"@id":"https://sayyafac.com/articles/ac-size-btu-calculator/#webpage"},"about":{"@id":"https://sayyafac.com/articles/ac-size-btu-calculator/#article"},"mainEntity":[{"@type":"Question","name":"كم متر يغطي مكيف 18,000 وحدة (1.5 طن) في الطائف؟","acceptedAnswer":{"@type":"Answer","text":"يغطي مكيف 18,000 وحدة غرف النوم والغرف المعزولة بمساحة تتراوح بين 18 و26 متراً مربعاً في أحياء وسط الطائف مثل شهار والوسام والسداد (أو حتى 28 متراً مربعاً في الشفا والهدا)، بينما تنخفض التغطية إلى نحو 16–20 متراً مربعاً إذا كانت الغرفة في الدور الأخير أو في مناطق الحوية والسيل ذات الشمس المباشرة."}},{"@type":"Question","name":"كيف أحسب حجم المكيف المناسب لمجلس ضيوف بمساحة 40 أو 45 متراً مربعاً؟","acceptedAnswer":{"@type":"Answer","text":"المجلس يتأثر بارتفاع الأسقف وكثرة الحضور؛ لذا فإن غرفة 40 إلى 45 متراً مربعاً تحتاج ما بين 34,000 و42,000 وحدة تبريد. عملياً في مجالس الطائف، نوصي بتركيب جهازين 18,000 وحدة أو جهازين 24,000 وحدة لتوزيع البرودة بالتساوي وتقليل الصيانة بدلاً من جهاز دولابي واحد أو سبليت كبير منفرد."}},{"@type":"Question","name":"هل من الأفضل شراء مكيف أكبر من مساحة الغرفة احتياطياً؟","acceptedAnswer":{"@type":"Answer","text":"لا؛ المبالغة في السعة (مثل وضع 30,000 وحدة في غرفة نوم 4×4 متر) تجعل الغرفة تثلج في دقائق ثم يفصل الكمبروسر ويتوقف قبل سحب الرطوبة، مما يرفع استهلاك تيار الإقلاع ويقصر عمر المكيف ويسبب تيار هواء بارداً مزعجاً أثناء النوم."}},{"@type":"Question","name":"هل تختلف مواسير النحاس المطلوبة بين مكيف 18 ألف و24 ألف وحدة عند التأسيس؟","acceptedAnswer":{"@type":"Answer","text":"نعم؛ مكيفات 18,000 وحدة تستخدم غالباً خط سائل 1/4 بوصة وخط سحب 1/2 بوصة (سماكة لا تقل عن 0.75 ملم)، بينما تحتاج مكيفات 24,000 وحدة في أغلب الموديلات الحديثة خط سحب أكبر بقطر 5/8 بوصة وسماكة 0.80 ملم، واستخدام ماسورة أضيق يخنق الكمبروسر."}},{"@type":"Question","name":"ما هو مقاس القاطع الكهربائي والسلك المناسب لمكيف 24,000 و36,000 وحدة؟","acceptedAnswer":{"@type":"Answer","text":"وفق كود البناء السعودي، يحتاج مكيف 24,000 وحدة إلى قاطع مخصص بسعة 25 إلى 30 أمبير مع سلك نحاسي بمقطع 6 ملم، بينما يتطلب المكيف الكبير 30,000 أو 36,000 وحدة قاطعاً من 32 إلى 40 أمبير وسلكاً بمقطع 6 إلى 10 ملم حسب طول المسار."}},{"@type":"Question","name":"لماذا تختلف حسابات التكييف بين الهدا والشفا والحوية والسيل الصغير؟","acceptedAnswer":{"@type":"Answer","text":"رغم تبعية الجميع للطائف، يرتفع قطاع الهدا والشفا لأكثر من 2,000 متر بمناخ جبلي معتدل صيفاً، فيكفي نحو 580–620 BTU لكل متر مربع؛ بينما تقع الحوية والسيل في منخفضات مفتوحة تشتد حرارتها ظهراً فتتطلب معامل تحميل يصل إلى 780–850 BTU للمتر المربع."}}]},{"@type":"BreadcrumbList","@id":"https://sayyafac.com/articles/ac-size-btu-calculator/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://sayyafac.com/"},{"@type":"ListItem","position":2,"name":"الأدلة الفنية","item":"https://sayyafac.com/articles/"},{"@type":"ListItem","position":3,"name":"حاسبة ودليل مقاس المكيف للغرفة","item":"https://sayyafac.com/articles/ac-size-btu-calculator/"}]}]}</script>
+</head>
+
+<body>
+
+  <a href="#main-content" class="sayyaf-skip-link">تخطي إلى المحتوى الرئيسي</a>
+
+  <!-- Live Availability Ticker Bar -->
+  <div class="sayyaf-ticker-bar" role="region" aria-label="شريط الأخبار الميدانية المباشرة">
+    <div class="sayyaf-ticker-badge">
+      <span class="sayyaf-pulse-dot" aria-hidden="true"></span>
+      <span>مباشر الطائف</span>
+    </div>
+    <div class="sayyaf-ticker-wrap">
+      <div class="sayyaf-ticker-track">
+        <div class="sayyaf-ticker-group">
+          <span class="sayyaf-ticker-item">⚡ <strong>جاهزية فورية:</strong> فريق صياف متاح الآن لتغطية كافة أحياء ومخططات وضواحي الطائف</span>
+          <span class="sayyaf-ticker-divider">•</span>
+          <span class="sayyaf-ticker-item">🕒 <strong>أوقات العمل المعتمدة:</strong> السبت – الخميس 07:00 ص – 11:50 م | الجمعة 02:00 م – 11:50 م</span>
+          <span class="sayyaf-ticker-divider">•</span>
+          <span class="sayyaf-ticker-item">📞 <strong>اتصال وواتساب مباشر:</strong> <a href="tel:+966538972324">0538972324</a></span>
+          <span class="sayyaf-ticker-divider">•</span>
+          <span class="sayyaf-ticker-item">🛡️ <strong>ضمان ميداني:</strong> ضمان معتمد 60 يوماً على التركيب وحتى 90 يوماً على الصيانة والقطع</span>
+          <span class="sayyaf-ticker-divider">•</span>
+          <span class="sayyaf-ticker-item">💳 <strong>طرق الدفع:</strong> سداد نقدي، شبكة مدى، وتحويل بنكي رسمي بعد الفحص والتشغيل</span>
+          <span class="sayyaf-ticker-divider">•</span>
+        </div>
+        <div class="sayyaf-ticker-group" aria-hidden="true">
+          <span class="sayyaf-ticker-item">⚡ <strong>جاهزية فورية:</strong> فريق صياف متاح الآن لتغطية كافة أحياء ومخططات وضواحي الطائف</span>
+          <span class="sayyaf-ticker-divider">•</span>
+          <span class="sayyaf-ticker-item">🕒 <strong>أوقات العمل المعتمدة:</strong> السبت – الخميس 07:00 ص – 11:50 م | الجمعة 02:00 م – 11:50 م</span>
+          <span class="sayyaf-ticker-divider">•</span>
+          <span class="sayyaf-ticker-item">📞 <strong>اتصال وواتساب مباشر:</strong> <span>0538972324</span></span>
+          <span class="sayyaf-ticker-divider">•</span>
+          <span class="sayyaf-ticker-item">🛡️ <strong>ضمان ميداني:</strong> ضمان معتمد 60 يوماً على التركيب وحتى 90 يوماً على الصيانة والقطع</span>
+          <span class="sayyaf-ticker-divider">•</span>
+          <span class="sayyaf-ticker-item">💳 <strong>طرق الدفع:</strong> سداد نقدي، شبكة مدى، وتحويل بنكي رسمي بعد الفحص والتشغيل</span>
+          <span class="sayyaf-ticker-divider">•</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Top Header Navigation -->
+  <header class="sayyaf-header">
+    <div class="container">
+      <div class="sayyaf-nav-wrapper">
+        <a href="/" class="sayyaf-brand-logo" aria-label="الرئيسية - صياف للتكييف">
+          <picture>
+            <source media="(max-width: 991px)" srcset="/assets/images/logo-mobile-117.webp 1x, /assets/images/logo-mobile-234.webp 2x">
+            <img src="/assets/images/logo-pc-76.webp" srcset="/assets/images/logo-pc-76.webp 1x, /assets/images/logo-pc-152.webp 2x" alt="صياف للتكييف" width="76" height="60" class="sayyaf-logo-img">
+          </picture>
+        </a>
+
+        <nav class="sayyaf-nav-links" aria-label="القائمة الرئيسية">
+          <a href="/" class="sayyaf-nav-link">الرئيسية</a>
+          <a href="/split-ac-installation-technician/" class="sayyaf-nav-link">تركيب مكيفات سبليت</a>
+          <a href="/maintenance/" class="sayyaf-nav-link">صيانة مكيفات</a>
+          <a href="/cleaning/" class="sayyaf-nav-link">تنظيف مكيفات</a>
+          <a href="/copper-piping/" class="sayyaf-nav-link">تأسيس مكيفات</a>
+          <a href="/articles/" class="sayyaf-nav-link active" aria-current="page">المدونة</a>
+        </nav>
+
+        <div class="sayyaf-nav-actions">
+          <a href="tel:+966538972324" class="sayyaf-phone-chip" title="اتصل بمركز صياف">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+            <span>0538972324</span>
+          </a>
+
+          <a href="https://wa.me/966538972324?text=السلام%20عليكم،%20أحتاج%20استشارة%20مقاس%20مكيف%20أو%20تأسيس%20في%20الطائف" class="sayyaf-btn-primary" target="_blank" rel="noopener noreferrer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.225 8.225 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24-1.48 0-2.93-.39-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.32a8.19 8.19 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24m4.52 11.66c-.19-.09-1.12-.55-1.3-.61-.17-.07-.3-.1-.43.1-.12.19-.48.61-.59.74-.11.12-.22.14-.41.05-.19-.09-.8-.3-1.52-.94-.56-.5-1-1.12-1.11-1.31-.11-.19-.01-.29.08-.38.08-.09.19-.22.28-.33.09-.11.13-.19.19-.32.06-.13.03-.24-.02-.33-.05-.09-.43-1.04-.59-1.42-.16-.38-.32-.33-.44-.33h-.37c-.13 0-.34.05-.52.24-.18.19-.69.67-.69 1.64s.71 1.9 0.81 2.03c.1.14 1.39 2.13 3.37 2.99.47.2 0.84.33 1.13.42.48.15.91.13 1.25.08.38-.06 1.17-.48 1.33-.94.17-.46.17-.86.12-.94-.05-.08-.18-.13-.37-.22z" />
+            </svg>
+            <span>واتساب فوري</span>
+          </a>
+
+          <button type="button" class="sayyaf-mobile-toggle" aria-label="فتح قائمة التنقل" aria-expanded="false">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="sayyaf-drawer-backdrop" aria-hidden="true"></div>
+  <aside class="sayyaf-drawer" aria-label="قائمة الجوال" aria-hidden="true" inert>
+    <div class="sayyaf-drawer-header">
+      <div class="sayyaf-brand-logo">
+        <img src="/assets/images/logo-mobile-117.webp" srcset="/assets/images/logo-mobile-117.webp 1x, /assets/images/logo-mobile-234.webp 2x" loading="lazy" alt="صياف للتكييف" width="117" height="40" style="height: 38px; width: auto;">
+      </div>
+      <button type="button" class="sayyaf-drawer-close" aria-label="إغلاق القائمة">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <nav class="sayyaf-drawer-links">
+      <a href="/" class="sayyaf-drawer-link"><span>الرئيسية</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg></a>
+      <a href="/split-ac-installation-technician/" class="sayyaf-drawer-link"><span>تركيب مكيفات سبليت</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg></a>
+      <a href="/maintenance/" class="sayyaf-drawer-link"><span>صيانة مكيفات</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg></a>
+      <a href="/cleaning/" class="sayyaf-drawer-link"><span>تنظيف مكيفات</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg></a>
+      <a href="/copper-piping/" class="sayyaf-drawer-link"><span>تأسيس مكيفات</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg></a>
+      <a href="/articles/" class="sayyaf-drawer-link active" aria-current="page"><span>المدونة</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg></a>
+    </nav>
+
+    <div class="sayyaf-drawer-footer">
+      <a href="tel:+966538972324" class="sayyaf-btn-lg sayyaf-btn-call" style="width: 100%;">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /></svg>
+        <span>اتصال: 0538972324</span>
+      </a>
+      <a href="https://wa.me/966538972324?text=السلام%20عليكم،%20أحتاج%20استشارة%20مقاس%20مكيف%20في%20الطائف" class="sayyaf-btn-lg sayyaf-btn-wa" style="width: 100%;" target="_blank" rel="noopener noreferrer">
+        <span>محادثة واتساب مباشرة</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main id="main-content" style="padding-block: 2rem 4rem;">
+    <div class="container">
+
+      <!-- Breadcrumbs -->
+      <nav class="article-breadcrumbs" aria-label="مسار التنقل">
+        <a href="/">الرئيسية</a>
+        <span>/</span>
+        <a href="/articles/">الأدلة الفنية</a>
+        <span>/</span>
+        <span aria-current="page">حاسبة ودليل مقاس المكيف للغرفة</span>
+      </nav>
+
+      <article class="article-body-wrapper">
+
+        <header class="article-header">
+          <span class="section-tag">معايرة الأحمال وتأسيس المواسير</span>
+          <h1 style="font-size: clamp(1.75rem, 3.5vw, 2.35rem); font-weight: 800; color: var(--color-primary); line-height: 1.3; margin-block: 0.5rem 1rem;">
+            كم طن مكيف أحتاج لغرفتي؟ حاسبة ودليل اختيار حجم المكيف المناسب بالـ BTU ومقاسات النحاس بالطائف
+          </h1>
+          <div class="article-meta-row">
+            <div class="article-meta-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+              <span>تاريخ التحديث: 14 ديسمبر 2026</span>
+            </div>
+            <div class="article-meta-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+              <span>بقلم: الفني أبو عيسى (كبير فنيي صياف)</span>
+            </div>
+            <div class="article-meta-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>مُعاير لأحياء الطائف والهدا والحوية</span>
+            </div>
+          </div>
+        </header>
+
+        <!-- TL;DR Box -->
+        <div style="background-color: var(--color-accent-light); border-right: 4px solid var(--color-accent); border-radius: var(--radius-sm); padding: 1.25rem 1.5rem; margin-bottom: 1.5rem;">
+          <p style="margin: 0; font-size: 1.03rem; font-weight: 700; color: var(--color-primary); line-height: 1.7;">
+            القاعدة السريعة للبيت في الطائف: لغرفة 4×4 إلى 4×5 أمتار (بارتفاع سقف قياسي 3 م) يكفي غالباً مكيف <strong>18,000 وحدة (1.5 طن)</strong>؛ وللصالات والمجالس المتوسطة 5×6 أمتار تحتاج <strong>24,000 وحدة (2 طن)</strong> مع مواسير نحاس بسحب <strong>5/8 بوصة</strong> وقاطع <strong>25–30 أمبير</strong>؛ أما إذا كانت الغرفة في الدور الأخير تحت شمس السطح مباشرة أو في الحوية والسيل فالحمل الحراري يرتفع درجة واحدة. أدخل بيانات غرفتك في الحاسبة أدناه لتعرف المقاس الدقيق فوراً.
+          </p>
+        </div>
+
+        <!-- Quick TOC -->
+        <nav aria-label="فهرس الدليل" style="background-color: var(--color-bg-subtle); border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 1.15rem 1.35rem; margin-bottom: 2rem;">
+          <div style="font-weight: 800; color: var(--color-primary); font-size: 0.98rem; margin-bottom: 0.65rem;">محتويات الدليل والحاسبة:</div>
+          <ul style="margin: 0; padding-right: 1.25rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 0.45rem 1.25rem; font-size: 0.9rem;">
+            <li><a href="#btu-calculator" style="color: var(--color-primary); font-weight: 700;">1. حاسبة مقاس المكيف للغرفة (BTU والنحاس)</a></li>
+            <li><a href="#btu-reference-table" style="color: var(--color-primary); font-weight: 600;">2. الجدول الشامل للمساحات والنحاس والقواطع</a></li>
+            <li><a href="#taif-climate-zones" style="color: var(--color-primary); font-weight: 600;">3. الفارق المناخي بين قطاعات الطائف الثلاثة</a></li>
+            <li><a href="#large-majlis" style="color: var(--color-primary); font-weight: 600;">4. الصالات والمجالس الكبرى: جهاز كبير أم جهازين؟</a></li>
+            <li><a href="#sizing-mistakes" style="color: var(--color-primary); font-weight: 600;">5. فخ المكيف الصغير جداً والمكيف الكبير جداً</a></li>
+            <li><a href="#pre-install-checklist" style="color: var(--color-primary); font-weight: 600;">6. فحص النحاس والكهرباء قبل شراء الجهاز</a></li>
+            <li><a href="#faq" style="color: var(--color-primary); font-weight: 600;">7. الأسئلة الشائعة لاختيار سعة المكيف</a></li>
+          </ul>
+        </nav>
+
+        <!-- Featured Image -->
+        <div style="margin-bottom: 2rem; border-radius: var(--radius-md); overflow: hidden; border: 1px solid var(--color-border);">
+          <img src="/assets/images/ac-room-sizing-taif-majlis.webp" srcset="/assets/images/ac-room-sizing-taif-majlis-480w.webp 480w, /assets/images/ac-room-sizing-taif-majlis-800w.webp 800w, /assets/images/ac-room-sizing-taif-majlis.webp 1200w" sizes="(max-width: 820px) calc(100vw - 40px), 780px" alt="مجلس عربي فسيح في الطائف يظهر توزيع مكيفين سبليت متقابلين مع مسافات التبريد القياسية" width="1200" height="675" fetchpriority="high">
+          <div style="padding: 0.75rem 1rem; background-color: var(--color-bg-subtle); font-size: 0.88rem; color: var(--color-text-muted);">
+            توزيع مكيفين سبليت في المجالس الكبيرة بالطائف يمنح تبريداً متوازناً لجميع الحضور ويمنع التيارات الهوائية المباشرة مع إمكانية تشغيل جهاز واحد عند قلة العدد.
+          </div>
+        </div>
+
+        <!-- ================================================================
+             الحاسبة التفاعلية لاختيار مقاس المكيف للغرفة في الطائف (BTU + النحاس)
+             ================================================================ -->
+        <section id="btu-calculator" class="sayyaf-tool-card" aria-labelledby="btu-tool-title">
+          <div class="sayyaf-tool-head">
+            <span class="sayyaf-tool-kicker">أداة هندسية معايرة لمدينة الطائف وضواحيها</span>
+            <h2 id="btu-tool-title" class="sayyaf-tool-title">حاسبة حجم المكيف المناسب لغرفتك (بالطن والـ BTU + النحاس والقاطع)</h2>
+            <p class="sayyaf-tool-subtitle">
+              أدخل أبعاد الغرفة وموقعها داخل الطائف وطبيعة الاستخدام لتعرف فوراً سعة المكيف الصحيحة، أقطار مواسير النحاس المطلوبة، وسعة القاطع الكهربائي قبل الشراء أو التأسيس.
+            </p>
+          </div>
+
+          <form id="btu-calculator-form" class="sayyaf-calc-form" action="#btu-results" method="get" novalidate aria-labelledby="btu-tool-title">
+            <!-- Input Mode Toggle -->
+            <fieldset class="sayyaf-fieldset">
+              <legend class="sayyaf-legend">طريقة إدخال مقاس الغرفة أو الصالة</legend>
+              <div class="sayyaf-radio-grid sayyaf-radio-grid--cols2">
+                <div class="sayyaf-radio-option">
+                  <input class="sayyaf-radio-input" type="radio" name="input_mode" id="mode-dims" value="dims" checked>
+                  <label class="sayyaf-radio-label" for="mode-dims">
+                    <span class="sayyaf-radio-title">أدخل الطول × العرض (بالمتر)</span>
+                    <span class="sayyaf-radio-sub">الأسهل لغرف النوم والمجالس المستطيلة</span>
+                  </label>
+                </div>
+                <div class="sayyaf-radio-option">
+                  <input class="sayyaf-radio-input" type="radio" name="input_mode" id="mode-area" value="area">
+                  <label class="sayyaf-radio-label" for="mode-area">
+                    <span class="sayyaf-radio-title">أدخل المساحة الإجمالية (م²) مباشرة</span>
+                    <span class="sayyaf-radio-sub">للصالات المفتوحة أو المخططات على الورق</span>
+                  </label>
+                </div>
+              </div>
+            </fieldset>
+
+            <!-- Length & Width Panel -->
+            <div id="btu-dims-fields" class="sayyaf-calc-grid">
+              <div class="sayyaf-calc-field">
+                <label for="btu-length" class="sayyaf-calc-label">طول الغرفة (بالمتر)</label>
+                <input id="btu-length" name="length" type="text" inputmode="decimal" value="5" class="sayyaf-calc-control" aria-describedby="btu-length-error" required>
+                <span id="btu-length-error" class="sayyaf-calc-error" role="alert"></span>
+              </div>
+              <div class="sayyaf-calc-field">
+                <label for="btu-width" class="sayyaf-calc-label">عرض الغرفة (بالمتر)</label>
+                <input id="btu-width" name="width" type="text" inputmode="decimal" value="4" class="sayyaf-calc-control" aria-describedby="btu-width-error" required>
+                <span id="btu-width-error" class="sayyaf-calc-error" role="alert"></span>
+              </div>
+            </div>
+
+            <!-- Direct Area Panel -->
+            <div id="btu-area-field" class="sayyaf-calc-field sayyaf-calc-field--full" hidden>
+              <label for="btu-direct-area" class="sayyaf-calc-label">المساحة الإجمالية بالمتر المربع (م²)</label>
+              <input id="btu-direct-area" name="area" type="text" inputmode="decimal" value="20" class="sayyaf-calc-control" aria-describedby="btu-area-error">
+              <span id="btu-area-error" class="sayyaf-calc-error" role="alert"></span>
+            </div>
+
+            <!-- Environment & Structure Controls -->
+            <div class="sayyaf-calc-grid">
+              <div class="sayyaf-calc-field">
+                <label for="btu-height" class="sayyaf-calc-label">ارتفاع السقف</label>
+                <select id="btu-height" name="height" class="sayyaf-calc-control">
+                  <option value="1.0" selected>سقف قياسي (2.8 – 3.2 متر)</option>
+                  <option value="1.12">سقف مرتفع (3.3 – 3.9 متر / جبس ساقط)</option>
+                  <option value="1.25">سقف صالة عالية (4.0 – 4.8 متر)</option>
+                  <option value="1.4">دبل هايت / سقف مفتوح (5 متر فأكثر)</option>
+                </select>
+              </div>
+
+              <div class="sayyaf-calc-field">
+                <label for="btu-district" class="sayyaf-calc-label">القطاع السكني في الطائف</label>
+                <select id="btu-district" name="district" class="sayyaf-calc-control">
+                  <option value="mountains">المرتفعات الباردة (الهدا، الشفا)</option>
+                  <option value="central" selected>قلب الطائف (شهار، الوسام، السداد، الخالدية، أم العراد)</option>
+                  <option value="hotter">المناطق المفتوحة الأدفأ (الحوية، السيل الصغير والكبير، الحلقة)</option>
+                </select>
+              </div>
+
+              <div class="sayyaf-calc-field">
+                <label for="btu-floor" class="sayyaf-calc-label">موقع الطابق وحرارة السقف</label>
+                <select id="btu-floor" name="floor" class="sayyaf-calc-control">
+                  <option value="0.95">دور أرضي مظلل أو شقة سفلية محمية</option>
+                  <option value="1.0" selected>طابق وسطي (فوقه شقة مسقوفة)</option>
+                  <option value="1.15">الدور الأخير / ملحق معزول حرارياً</option>
+                  <option value="1.22">الدور الأخير / ملحق سطح مكشوف للشمس دون عزل</option>
+                </select>
+              </div>
+
+              <div class="sayyaf-calc-field">
+                <label for="btu-sun" class="sayyaf-calc-label">التعرض للشمس وحجم النوافذ</label>
+                <select id="btu-sun" name="sun" class="sayyaf-calc-control">
+                  <option value="0.94">واجهة شمالية مظللة أو نافذة صغيرة</option>
+                  <option value="1.0" selected>شمس متوسطة ونوافذ عادية</option>
+                  <option value="1.12">واجهة غربية أو جنوبية حارة مع شمس العصر</option>
+                  <option value="1.2">نوافذ زجاجية كبيرة جداً (بانوراما) معرضة للشمس</option>
+                </select>
+              </div>
+
+              <div class="sayyaf-calc-field">
+                <label for="btu-usage" class="sayyaf-calc-label">طبيعة استخدام الغرفة</label>
+                <select id="btu-usage" name="usage" class="sayyaf-calc-control">
+                  <option value="1|0" selected>غرفة نوم / مكتب منزلي هادئ</option>
+                  <option value="1|2000">صالة معيشة عائلية (تفتح وتغلق باستمرار)</option>
+                  <option value="1.08|4500">مجلس ضيوف / ديوانية كبيرة</option>
+                  <option value="1.15|5500">مطبخ أو محل تجاري بباب متكرر الفتح</option>
+                  <option value="1.05|2500">استراحة أو شاليه في الهدا والشفا</option>
+                </select>
+              </div>
+
+              <div class="sayyaf-calc-field">
+                <label for="btu-occupants" class="sayyaf-calc-label">عدد الأشخاص المعتاد داخل المكان</label>
+                <select id="btu-occupants" name="occupants" class="sayyaf-calc-control">
+                  <option value="0" selected>1 – 2 شخص (حمل قياسي)</option>
+                  <option value="1200">3 – 5 أشخاص (عائلة متوسطة)</option>
+                  <option value="3000">6 – 10 أشخاص (تجمع عائلي / مجلس)</option>
+                  <option value="6000">أكثر من 10 أشخاص (ولائم ومجالس كبرى)</option>
+                </select>
+              </div>
+
+              <div class="sayyaf-calc-field sayyaf-calc-field--full">
+                <label for="btu-unit-pref" class="sayyaf-calc-label">نوع المكيف المطلوب أو التأسيس المتاح</label>
+                <select id="btu-unit-pref" name="unit_pref" class="sayyaf-calc-control">
+                  <option value="split" selected>سبليت جداري (الأفضل كفاءة وهدوءاً)</option>
+                  <option value="floor">دولابي (أرضي) للصالات والمجالس الكبيرة أو المساجد</option>
+                  <option value="concealed">مخفي / كونسيلد فوق السقف المستعار</option>
+                  <option value="window">مكيف شباك (للملحق أو الفتحات القائمة)</option>
+                </select>
+              </div>
+
+              <label class="sayyaf-check-row" for="btu-open-stairs">
+                <input id="btu-open-stairs" type="checkbox" class="sayyaf-check-input">
+                <span class="sayyaf-check-text">المكان مفتوح على ممر واسع أو درج داخلي بدون باب (+18%)</span>
+              </label>
+
+              <label class="sayyaf-check-row" for="btu-heat-devices">
+                <input id="btu-heat-devices" type="checkbox" class="sayyaf-check-input">
+                <span class="sayyaf-check-text">يوجد فرن، سخان قهوة مستمر، أو إضاءة قوية وأجهزة كثيرة</span>
+              </label>
+            </div>
+
+            <div class="sayyaf-calc-actions">
+              <button type="submit" class="sayyaf-calc-submit">احسب مقاس المكيف والنحاس الآن</button>
+              <button type="button" id="btu-reset-btn" class="sayyaf-calc-reset">إعادة ضبط القيم</button>
+            </div>
+          </form>
+
+          <!-- Polite Live Status -->
+          <div id="btu-live-status" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+
+          <!-- Output Results Panel -->
+          <div id="btu-results" class="sayyaf-results-panel">
+            <div class="sayyaf-results-header">
+              <span class="sayyaf-results-badge">التوصية الهندسية لمناخ الطائف</span>
+              <p class="sayyaf-results-summary">نتائج فورية تشمل مواصفات التأسيس والكهرباء</p>
+            </div>
+
+            <div class="sayyaf-btu-hero">
+              <div id="btu-out-recommended" class="sayyaf-btu-primary-val">18,000 وحدة (1.5 طن) — سبليت</div>
+              <div id="btu-out-load" class="sayyaf-btu-submeta">المساحة: 20 م² • الحمل الحراري المحسوب: 13,600 وحدة • سعة تجارية مضمونة بتبريد مريح دون إجهاد</div>
+            </div>
+
+            <!-- 4-Tile Technical Specs -->
+            <div class="sayyaf-spec-metrics sayyaf-spec-metrics--4">
+              <div class="sayyaf-spec-tile">
+                <span class="sayyaf-spec-tile-label">ماسورة النحاس (السائل)</span>
+                <span id="btu-out-liquid" class="sayyaf-spec-tile-value">1/4" (6.35 ملم)</span>
+                <span class="sayyaf-spec-tile-note">الخط الرفيع الواصل للمبخر</span>
+              </div>
+              <div class="sayyaf-spec-tile">
+                <span class="sayyaf-spec-tile-label">ماسورة النحاس (السحب)</span>
+                <span id="btu-out-suction" class="sayyaf-spec-tile-value">1/2" (12.7 ملم)</span>
+                <span class="sayyaf-spec-tile-note">خط الراجع المعزول حرارياً</span>
+              </div>
+              <div class="sayyaf-spec-tile">
+                <span class="sayyaf-spec-tile-label">أقل سماكة نحاس معتمدة</span>
+                <span id="btu-out-thickness" class="sayyaf-spec-tile-value">0.75 ملم (أمريكي مولر)</span>
+                <span class="sayyaf-spec-tile-note">تحمل ضغط فريون R410A</span>
+              </div>
+              <div class="sayyaf-spec-tile">
+                <span class="sayyaf-spec-tile-label">القاطع وسلك الكهرباء</span>
+                <span id="btu-out-breaker" class="sayyaf-spec-tile-value">20 أمبير / سلك 4 ملم</span>
+                <span class="sayyaf-spec-tile-note">خط مستقل للوحدة وفق الكود</span>
+              </div>
+            </div>
+
+            <!-- Dynamic Advisories -->
+            <div id="btu-out-advisory" class="sayyaf-advisory-box sayyaf-advisory-box--success"></div>
+            <div id="btu-out-taif-tip" class="sayyaf-advisory-box"></div>
+
+            <!-- Action CTAs (Includes Bridge to Electricity Calculator!) -->
+            <div class="sayyaf-result-ctas">
+              <a id="btu-to-electricity-link" href="/articles/ac-electricity-consumption-guide/?btu=18000&units=1&climate=taif#electricity-estimator" class="sayyaf-btn-primary">
+                <span>احسب كم يصرف هذا المكيف كهرباء بالريال شهرياً ←</span>
+              </a>
+              <a id="btu-whatsapp-cta" href="https://wa.me/966538972324?text=السلام%20عليكم،%20حسبت%20مقاس%20المكيف%20عبر%20الموقع%20وأحتاج%20معاينة%20وتركيب%20في%20الطائف" class="sayyaf-btn-secondary" target="_blank" rel="noopener noreferrer">
+                <span>مشاركة النتيجة مع فني صياف عبر واتساب</span>
+              </a>
+              <a href="/split-ac-installation-technician/" class="sayyaf-btn-secondary">
+                <span>حجز فني تركيب سبليت بالطائف</span>
+              </a>
+              <a href="/copper-piping/" class="sayyaf-btn-secondary">
+                <span>تأسيس نحاس أمريكي مولر</span>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <div class="article-prose">
+
+          <!-- Section 2: Master Sizing Table -->
+          <h2 id="btu-reference-table">الجدول المرجعي الشامل: مقاس المكيف بالـ BTU والطن، أقطار النحاس، والقواطع</h2>
+          <p>
+            <strong>اختيار مقاس المكيف الصحيح لا يتوقف عند الرقم المكتوب على الكرتون؛ بل يبدأ من تأسيس مواسير النحاس بالقطر الصحيح داخل الجدار قبل اللياسة واختيار القاطع الكهربائي الملائم</strong>. الجدول التالي يجمع بين توصيات المساحة في الطائف والمواصفات الميدانية التي نعمل بها يومياً (متوافقة تماماً مع <a href="/articles/split-ac-guide/" style="color: var(--color-primary); font-weight: 700; text-decoration: underline;">دليل تركيب مكيفات السبليت بالطائف</a>):
+          </p>
+
+          <div class="sayyaf-data-table-wrap" tabindex="0" role="region" aria-labelledby="btu-table-caption">
+            <table class="sayyaf-data-table">
+              <caption id="btu-table-caption">جدول مقاسات المكيفات، التغطية بالمتر المربع في الطائف، أقطار مواسير النحاس، والقواطع الكهربائية</caption>
+              <thead>
+                <tr>
+                  <th scope="col">سعة المكيف (وحدة / طن)</th>
+                  <th scope="col">المساحة المناسبة في الطائف</th>
+                  <th scope="col">أبعاد مثال تقريبية</th>
+                  <th scope="col">قطر النحاس (السائل × السحب)</th>
+                  <th scope="col">أقل سماكة جدار النحاس</th>
+                  <th scope="col">القاطع والسلك الموصى به</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">12,000 وحدة (1 طن)</th>
+                  <td data-label="المساحة المناسبة">10 – 16 م²</td>
+                  <td data-label="أبعاد مثال">3 × 4 م أو مكتب صغير</td>
+                  <td data-label="قطر النحاس">1/4" × 3/8" بوصة</td>
+                  <td data-label="سماكة النحاس">0.70 ملم</td>
+                  <td data-label="القاطع والسلك">16 أمبير / سلك 4 ملم</td>
+                </tr>
+                <tr>
+                  <th scope="row">18,000 وحدة (1.5 طن)</th>
+                  <td data-label="المساحة المناسبة">16 – 26 م²</td>
+                  <td data-label="أبعاد مثال">4 × 4.5 م أو 4 × 5.5 م</td>
+                  <td data-label="قطر النحاس">1/4" × 1/2" بوصة</td>
+                  <td data-label="سماكة النحاس"><strong>0.75 ملم (مولر)</strong></td>
+                  <td data-label="القاطع والسلك">20 أمبير / سلك 4 ملم</td>
+                </tr>
+                <tr>
+                  <th scope="row">24,000 وحدة (2 طن)</th>
+                  <td data-label="المساحة المناسبة">25 – 35 م²</td>
+                  <td data-label="أبعاد مثال">5 × 6 م أو مجلس متوسط</td>
+                  <td data-label="قطر النحاس">1/4" أو 3/8" × 5/8" بوصة</td>
+                  <td data-label="سماكة النحاس"><strong>0.80 ملم (مولر)</strong></td>
+                  <td data-label="القاطع والسلك">25 – 30 أمبير / سلك 6 ملم</td>
+                </tr>
+                <tr>
+                  <th scope="row">30,000 وحدة (2.5 طن)</th>
+                  <td data-label="المساحة المناسبة">34 – 44 م²</td>
+                  <td data-label="أبعاد مثال">5 × 7 م أو صالة كبيرة</td>
+                  <td data-label="قطر النحاس">3/8" × 5/8" بوصة</td>
+                  <td data-label="سماكة النحاس">0.85 ملم</td>
+                  <td data-label="القاطع والسلك">32 أمبير / سلك 6 ملم</td>
+                </tr>
+                <tr>
+                  <th scope="row">36,000 وحدة (3 طن)</th>
+                  <td data-label="المساحة المناسبة">42 – 55 م²</td>
+                  <td data-label="أبعاد مثال">6 × 8 م (سبليت أو دولابي)</td>
+                  <td data-label="قطر النحاس">3/8" × 5/8" أو 3/4" بوصة</td>
+                  <td data-label="سماكة النحاس">0.85 ملم</td>
+                  <td data-label="القاطع والسلك">32 – 40 أمبير / سلك 6–10 ملم</td>
+                </tr>
+                <tr>
+                  <th scope="row">48,000 – 60,000 وحدة (4–5 طن)</th>
+                  <td data-label="المساحة المناسبة">55 – 90 م²</td>
+                  <td data-label="أبعاد مثال">مجالس كبرى / صالات مناسبات (أو جهازين 24k)</td>
+                  <td data-label="قطر النحاس">3/8" × 3/4" أو 7/8" بوصة</td>
+                  <td data-label="سماكة النحاس">0.90 – 1.00 ملم</td>
+                  <td data-label="القاطع والسلك">40 – 60 أمبير / سلك 10 ملم</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="article-callout-box">
+            <div class="article-callout-title">تحذير مهم قبل تأسيس النحاس في الدور العظم:</div>
+            <p style="margin: 0;">
+              إذا كانت الصالة في مخطط البيت 24 م² أو قريبة من حد <strong>18,000 إلى 24,000 وحدة</strong>، أسّس دائماً خط سحب <strong>5/8 بوصة</strong> وسماكة لا تقل عن <strong>0.80 ملم</strong> وسلك كهرباء <strong>6 ملم</strong> داخل الجدار؛ لأنك بهذه الخطوة تضمن صلاحية الجدار لتركيب 24,000 وحدة أو 18,000 وحدة باستخدام وصلة (نقاصة) خارجية دون تكسير البلاط أو الجبس مستقبلاً. اطلب مراجعة المخطط معنا عبر صفحة <a href="/copper-piping/" style="color: var(--color-primary); font-weight: 700; text-decoration: underline;">تأسيس وتمديد مواسير النحاس بالطائف</a>.
+            </p>
+          </div>
+
+          <!-- Section 3: Taif 3 Climate Zones -->
+          <h2 id="taif-climate-zones">لماذا تختلف حسبة المكيف داخل الطائف؟ القطاعات المناخية الثلاثة</h2>
+          <p>
+            <strong>اعتماد قاعدة ثابتة مثل "600 أو 1000 وحدة لكل متر مربع" لجميع مناطق السعودية يوقع أصحاب المنازل في الطائف في خطأ التقدير</strong>؛ لأن تضاريس الطائف تتدرج بين جبال عالية ومنخفضات شبه صحراوية في نطاق واحد:
+          </p>
+          <ul>
+            <li><strong>القطاع الجبلي المرتفع (الهدا والشفا والمرتفعات المشابهة):</strong> تتراوح درجات الحرارة القصوى غالباً بين 31°م و35°م وتنخفض سريعاً بعد العصر، لذلك يكفي هنا معامل يتراوح بين <strong>580 إلى 640 وحدة/م²</strong> للغرف المعزولة جيداً، بشرط الاهتمام بخيار الحار/البارد (<a href="/articles/taif-winter-heating-guide/" style="color: var(--color-primary); font-weight: 700; text-decoration: underline;">التدفئة شتاءً</a>) وعزل المواسير الخارجية ضد الرطوبة والضباب.</li>
+            <li><strong>قطاع قلب الطائف والمخططات الوسطى (شهار، الوسام، السداد، الخالدية، أم العراد، قروى):</strong> ارتفاع يقارب 1,870 م بمناخ صيفي معتدل نهاراً وبارد نسبياً ليلاً، والمعامل العملي الآمن هو <strong>680 إلى 730 وحدة/م²</strong> مع إضافة هامش للأدوار الأخيرة والأسقف المرتفعة.</li>
+            <li><strong>القطاع الشرقي والمناطق المفتوحة الأدفأ (الحوية، السيل الصغير، السيل الكبير، الحلقة):</strong> هنا تتجاوز حرارة الظهيرة في يوليو وأغسطس حاجز 40–43°م مع غبار ورياح ساخنة؛ ولذلك نرفع معامل الحمل إلى <strong>780 إلى 850 وحدة/م²</strong> مع التشديد على مكيفات ضاغط مداري (T3 Tropical) وسماكة نحاس عالية.</li>
+          </ul>
+
+          <!-- Section 4: Large Majlis Decision (Dual Split vs Floor-Standing) -->
+          <h2 id="large-majlis">الصالات والمجالس الواسعة (أكثر من 40 م²): مكيف واحد كبير أم جهازين؟</h2>
+          <p>
+            <strong>عندما يتجاوز الحمل المطلوب 36,000 وحدة في مجلس ضيوف أو صالة معيشة مستطيلة بطول 8–10 أمتار، يكون توزيع جهازين سبليت متقابلين أو متجاورين أنجح غالباً من الاعتماد على جهاز واحد ضخم</strong>:
+          </p>
+
+          <!-- Clean Inline SVG Schematic: Dual Split vs Single Heavy Unit in Large Majlis -->
+          <figure class="sayyaf-schematic-figure">
+            <svg viewBox="0 0 720 220" width="720" height="220" role="img" aria-labelledby="svg-majlis-title svg-majlis-desc" style="width: 100%; height: auto;">
+              <title id="svg-majlis-title">مقارنة توزيع الهواء البارد في مجلس طويل بطول 9 أمتار بين جهاز واحد وجهازين</title>
+              <desc id="svg-majlis-desc">مخطط يوضح بقعة ساخنة في آخر المجلس عند استخدام جهاز واحد مقابل تغطية متكافئة وهادئة عند توزيع جهازين سبليت.</desc>
+              <rect x="0" y="0" width="720" height="220" rx="10" fill="#f8fafc" />
+              <!-- Left Box: Single Big AC (Weak at far end) -->
+              <rect x="30" y="38" width="305" height="145" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" />
+              <rect x="260" y="42" width="60" height="16" rx="4" fill="#b45309" />
+              <text x="182" y="25" fill="#78350f" font-family="Cairo, sans-serif" font-size="13" font-weight="800" text-anchor="middle">مكيف واحد 36 ألف في طرف المجلس</text>
+              <path d="M 290 62 C 260 95, 220 115, 175 118" stroke="#0284c7" stroke-width="3" fill="none" stroke-dasharray="6 4" />
+              <circle cx="85" cy="115" r="32" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5" />
+              <text x="85" y="119" fill="#991b1b" font-family="Cairo, sans-serif" font-size="11" font-weight="700" text-anchor="middle">زوايا دافئة</text>
+              <text x="278" y="96" fill="#0369a1" font-family="Cairo, sans-serif" font-size="11" font-weight="700" text-anchor="middle">دفع هواء مزعج</text>
+              <text x="182" y="202" fill="#64748b" font-family="Cairo, sans-serif" font-size="11" text-anchor="middle">برودة قاسية قرب الجهاز وضعف في أقصى الصالة</text>
+
+              <!-- Right Box: Dual Split Balanced -->
+              <rect x="385" y="38" width="305" height="145" rx="8" fill="#ffffff" stroke="#86efac" stroke-width="2" />
+              <rect x="430" y="42" width="54" height="16" rx="4" fill="#0b3b60" />
+              <rect x="590" y="42" width="54" height="16" rx="4" fill="#0b3b60" />
+              <text x="538" y="25" fill="#14532d" font-family="Cairo, sans-serif" font-size="13" font-weight="800" text-anchor="middle">جهازان 18 أو 24 ألف بتوزيع متوازن</text>
+              <path d="M 457 62 C 455 100, 440 130, 425 148" stroke="#15803d" stroke-width="2.5" fill="none" />
+              <path d="M 617 62 C 618 100, 635 130, 650 148" stroke="#15803d" stroke-width="2.5" fill="none" />
+              <circle cx="538" cy="122" r="34" fill="#dcfce7" stroke="#15803d" stroke-width="1.5" />
+              <text x="538" y="126" fill="#14532d" font-family="Cairo, sans-serif" font-size="11" font-weight="800" text-anchor="middle">تبريد متساوي</text>
+              <text x="538" y="202" fill="#166534" font-family="Cairo, sans-serif" font-size="11" font-weight="700" text-anchor="middle">هدوء + إمكانية تشغيل جهاز واحد وقت العائلة فقط</text>
+            </svg>
+            <figcaption>
+              توزيع جهازين أصغر حجماً في الصالات الطويلة يزيل البقع الساخنة، ويسمح لك بإطفاء أحد الجهازين عند الجلوس المعتاد لتوفير نصف الكهرباء.
+            </figcaption>
+          </figure>
+
+          <p>
+            متى نختار المكيف <strong>الدولابي (الأرضي 3–5 طن)</strong> بدلاً من جهازين سبليت؟ عندما تكون الجدران كلها نوافذ زجاجية لا تسمح بتعليق وحدتين داخليتين، أو في المساجد والديوانيات المفتوحة ذات السقف المرتفع التي تحتاج لرمي هواء قوي يتجاوز 10–14 متراً.
+          </p>
+
+          <!-- Section 5: Undersized vs Oversized Traps -->
+          <h2 id="sizing-mistakes">مقارنة أخطاء اختيار المقاس: المكيف الأصغر أم الأكبر من اللازم؟</h2>
+          <p>
+            <strong>كثير من الملاك في الطائف يظنون أن خطأ التقدير يقتصر على شراء مكيف صغير؛ لكن في الواقع كلا الخطأين يرفع الأعطال والفاتورة</strong>:
+          </p>
+          <ul>
+            <li><strong>فخ المكيف الأصغر من مساحة الغرفة:</strong> وضع 12,000 وحدة في غرفة 4.5×5 متر أو وضع 18,000 وحدة في مجلس 32 م² يجبر الكمبروسر على الدوران المستمر بنسبة 100% دون فصل، فترتفع فاتورة الكهرباء ويتلف الضاغط أو الكباستور خلال موسمين فقط.</li>
+            <li><strong>فخ المكيف الأكبر من اللازم (Oversizing):</strong> وضع 24,000 أو 30,000 وحدة في غرفة نوم صغيرة 3.5×4 متر يجعل الغرفة تبرُد خلال 5 دقائق فقط ثم يفصل الكمبروسر (Short Cycling) قبل أن يكمل سحب الرطوبة؛ والنتيجة هواء رطب بارد مزعج واستهلاك عالٍ مع تيار الإقلاع وتآكل سريع في ملفات التوصيل.</li>
+          </ul>
+
+          <div style="margin-block: 1.5rem 2rem; border-radius: var(--radius-md); overflow: hidden; border: 1px solid var(--color-border);">
+            <img src="/assets/images/install-aston-cantilever-bracket.webp" srcset="/assets/images/install-aston-cantilever-bracket-480w.webp 480w, /assets/images/install-aston-cantilever-bracket-720w.webp 720w, /assets/images/install-aston-cantilever-bracket.webp 900w" sizes="(max-width: 820px) calc(100vw - 40px), 780px" alt="تثبيت وحدة مكيف خارجية على كوابيل جدارية متينة وموازين احترافية في الطائف مع لفافة نحاس معزولة" width="900" height="1200" loading="lazy">
+            <div style="padding: 0.75rem 1rem; background-color: var(--color-bg-subtle); font-size: 0.88rem; color: var(--color-text-muted);">
+              تركيب ميداني لفريق صياف بالطائف: مراعاة ثبات الكوابيل الجدارية وقطر النحاس والعزل الحراري الكامل قبل تفريغ الهواء بالفاكيوم تضمن وصول كامل سعة الـ BTU للغرفة.
+            </div>
+          </div>
+
+          <!-- Section 6: Pre-installation Technical Verification -->
+          <h2 id="pre-install-checklist">4 فحوصات ميدانية قبل شراء أو تركيب المكيف الجديد</h2>
+          <ol>
+            <li><strong>مطابقة النحاس القديم داخل الجدار مع المكيف الجديد:</strong> إذا كنت تستبدل مكيفاً قديماً وتنوي ترقية السعة من 18,000 إلى 24,000 وحدة، تأكد أولاً من قطر مواسير النحاس المدفونة وسماكتها وهل كانت مخصصة لغاز R22 أو <a href="/articles/freon-types-guide/" style="color: var(--color-primary); font-weight: 700; text-decoration: underline;">فريون R410A الأعلى ضغطاً</a>، واطلب تنظيفها بالنيتروجين (Flushing) قبل التركيب.</li>
+            <li><strong>التحقق من طول المسار بين الداخلي والخارجي:</strong> ألا يقل عن 3 أمتار لمنع انتقال ضجيج الكمبروسر، وإذا زاد طول النحاس عن 12–15 متراً يلزم إضافة شحنة فريون معوضة بالميزان.</li>
+            <li><strong>وجود القاطع والسلك الملائم بمفتاح المكيف:</strong> تشغيل مكيف 24,000 أو 30,000 وحدة على سلك 2.5 ملم أو مفتاح قديم مهترئ يسبب حرارة في التوصيلات وهبوطاً في جهد الإقلاع.</li>
+            <li><strong>موقع تصريف المياه واتجاه الهواء:</strong> تجنب توجيه ريش المكيف مباشرة نحو السرير أو منطقة الجلوس الرئيسية في المجلس لتفادي التيار المباشر.</li>
+          </ol>
+
+          <!-- Mid-Content CTA -->
+          <div class="sayyaf-article-cta">
+            <div class="sayyaf-article-cta-title">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>متردد بين مقاسين أو تجهّز لتأسيس نحاس في فيلا أو شقة جديدة بالطائف؟</span>
+            </div>
+            <p class="sayyaf-article-cta-desc">
+              أرسل صورة الغرفة أو مخطط المنزل عبر واتساب ليراجع معك الفني أبو عيسى وفريق صياف المقاس الأنسب وأقطار النحاس الدقيقة وتوزيع الوحدات.
+            </p>
+            <div class="sayyaf-article-cta-actions">
+              <a href="https://wa.me/966538972324?text=السلام%20عليكم،%20أرغب%20في%20استشارة%20مقاس%20مكيف%20أو%20حجز%20تركيب%20وتأسيس%20نحاس%20في%20الطائف" class="sayyaf-btn-primary" target="_blank" rel="noopener noreferrer">
+                <span>استشارة وحجز عبر واتساب</span>
+              </a>
+              <a href="tel:+966538972324" class="sayyaf-phone-chip">
+                <span>اتصال مباشر: 0538972324</span>
+              </a>
+              <a href="/split-ac-installation-technician/" style="color: var(--color-primary); font-weight: 700; text-decoration: underline; font-size: 0.92rem; margin-right: auto;">
+                حجز فني تركيب سبليت ←
+              </a>
+            </div>
+          </div>
+
+          <!-- Section 7: FAQ -->
+          <h2 id="faq">أسئلة شائعة حول اختيار مقاس المكيف للغرفة</h2>
+
+          <div class="chunk-faq-grid">
+            <div class="chunk-faq-card">
+              <h3 class="chunk-faq-question">كم متر يغطي مكيف 18,000 وحدة (1.5 طن) في الطائف؟</h3>
+              <p class="chunk-faq-answer">
+                <strong>يغطي مكيف 18,000 وحدة غرف النوم والغرف المعزولة بمساحة 18 إلى 26 متراً مربعاً في أحياء وسط الطائف</strong> (أو حتى 28 م² في الشفا والهدا)، بينما تنخفض التغطية إلى 16–20 م² إذا كانت الغرفة في الدور الأخير تحت شمس مباشرة أو في مناطق الحوية والسيل.
+              </p>
+            </div>
+
+            <div class="chunk-faq-card">
+              <h3 class="chunk-faq-question">كيف أحسب حجم المكيف المناسب لمجلس ضيوف بمساحة 40 أو 45 متراً مربعاً؟</h3>
+              <p class="chunk-faq-answer">
+                <strong>يحتاج المجلس بمساحة 40 إلى 45 م² ما بين 34,000 و42,000 وحدة تبريد</strong> بسبب كثرة الحضور وارتفاع الأسقف؛ وعملياً نوصي في الطائف بتركيب جهازين 18,000 وحدة أو جهازين 24,000 وحدة لتوزيع الهواء بالتساوي وإمكانية تشغيل واحد فقط في الأيام العادية.
+              </p>
+            </div>
+
+            <div class="chunk-faq-card">
+              <h3 class="chunk-faq-question">هل من الأفضل شراء مكيف أكبر من مساحة الغرفة احتياطياً؟</h3>
+              <p class="chunk-faq-answer">
+                <strong>لا؛ المكيف الأكبر من اللازم يفصل قبل سحب الرطوبة (Short Cycling)</strong>، مما يرفع استهلاك تيار الإقلاع، ويقصر عمر الكمبروسر، ويسبب هواءً بارداً مزعجاً ورطوبة خفيفة في غرف النوم.
+              </p>
+            </div>
+
+            <div class="chunk-faq-card">
+              <h3 class="chunk-faq-question">هل تختلف مواسير النحاس المطلوبة بين مكيف 18 ألف و24 ألف وحدة عند التأسيس؟</h3>
+              <p class="chunk-faq-answer">
+                <strong>نعم؛ مقاس 18,000 وحدة يستخدم غالباً خط سحب 1/2 بوصة وسماكة 0.75 ملم</strong>، بينما تتطلب أغلب مكيفات 24,000 وحدة خط سحب أوسع بقطر <strong>5/8 بوصة وسماكة 0.80 ملم</strong> لعدم خنق الضاغط وتقليل كفاءة التبريد.
+              </p>
+            </div>
+
+            <div class="chunk-faq-card">
+              <h3 class="chunk-faq-question">ما هو مقاس القاطع الكهربائي والسلك المناسب لمكيف 24,000 و36,000 وحدة؟</h3>
+              <p class="chunk-faq-answer">
+                <strong>وفق الكود السعودي، يحتاج مكيف 24,000 وحدة لقاطع 25 إلى 30 أمبير مع سلك 6 ملم</strong>، بينما يتطلب مكيف 30,000 أو 36,000 وحدة قاطعاً بسعة 32 إلى 40 أمبير وسلكاً بمقطع 6 إلى 10 ملم في خط مستقل.
+              </p>
+            </div>
+
+            <div class="chunk-faq-card">
+              <h3 class="chunk-faq-question">لماذا تختلف حسابات التكييف بين الهدا والشفا والحوية والسيل الصغير؟</h3>
+              <p class="chunk-faq-answer">
+                <strong>بسبب فرق الارتفاع وذروة الظهيرة؛ فالمرتفعات الجبلية بالهدا والشفا تعتدل صيفاً فتكفيها 580–640 وحدة/م²</strong>، بينما ترتفع حرارة المنخفضات المفتوحة بالحوية والسيل نهاراً وتتطلب 780–850 وحدة/م² لضمان عدم إجهاد الكمبروسر ظهراً.
+              </p>
+            </div>
+          </div>
+
+          <!-- Related Guides & Services -->
+          <div id="related-guides" style="background-color: var(--color-bg-subtle); border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 1.25rem 1.5rem; margin-top: 2rem;">
+            <h3 style="margin-top: 0; color: var(--color-primary); font-size: 1.1rem;">أدلة وخدمات صياف ذات الصلة:</h3>
+            <ul style="margin-bottom: 0;">
+              <li><a href="/articles/ac-electricity-consumption-guide/" style="color: var(--color-primary); font-weight: 700;">جدول وحاسبة استهلاك المكيفات بالريال وفق تسعيرة الكهرباء السعودية 2026 و2027</a></li>
+              <li><a href="/split-ac-installation-technician/" style="color: var(--color-primary); font-weight: 700;">فني تركيب مكيفات سبليت بالطائف مع تفريغ الفاكيوم وضمان 60 يوماً</a></li>
+              <li><a href="/copper-piping/" style="color: var(--color-primary); font-weight: 700;">تأسيس وتمديد مواسير نحاس مولر الأمريكي للفلل والمباني قيد الإنشاء بالطائف</a></li>
+              <li><a href="/articles/split-ac-guide/" style="color: var(--color-primary); font-weight: 700;">الدليل الهندسي الشامل لتركيب مكيفات السبليت وقواعد السماكات والميول</a></li>
+              <li><a href="/articles/freon-types-guide/" style="color: var(--color-primary); font-weight: 700;">دليل أنواع الفريون R410A و R22 وضغوط التشغيل السليمة</a></li>
+            </ul>
+          </div>
+
+          <!-- Direct CTAs -->
+          <div style="display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 2rem;">
+            <a href="tel:+966538972324" class="sayyaf-btn-lg sayyaf-btn-call">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /></svg>
+              <span>اتصال مباشر: 0538972324</span>
+            </a>
+            <a href="https://wa.me/966538972324?text=السلام%20عليكم،%20أحتاج%20حجز%20تركيب%20أو%20تأسيس%20نحاس%20في%20الطائف" class="sayyaf-btn-lg sayyaf-btn-wa" target="_blank" rel="noopener noreferrer">
+              <span>تواصل واتساب مباشر</span>
+            </a>
+            <a href="/copper-piping/" class="sayyaf-btn-lg" style="background-color: var(--color-primary); color: #ffffff; text-decoration: none;">
+              <span>تفاصيل خدمة تأسيس النحاس ←</span>
+            </a>
+          </div>
+
+        </div>
+
+        <!-- Author Bio Box -->
+        <div class="sayyaf-author-box">
+          <div class="sayyaf-author-avatar">ع</div>
+          <div class="sayyaf-author-info">
+            <div class="sayyaf-author-name">الفني أبو عيسى</div>
+            <div class="sayyaf-author-title">كبير فنيي التكييف والتبريد الميداني ومؤسس صياف للتكييف بالطائف</div>
+            <p class="sayyaf-author-bio">
+              خبرة ميدانية تزيد عن 12 عاماً في حساب الأحمال الحرارية، تأسيس شبكات النحاس الأمريكي، وتركيب وصيانة مكيفات السبليت والدولابي بمناخ أحياء ومرتفعات الطائف وفق أعلى معايير الكفاءة والأمان.
+            </p>
+          </div>
+        </div>
+
+      </article>
+
+    </div>
+  </main>
+
+  <!-- Global Footer -->
+  <footer class="sayyaf-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div style="margin-bottom: 1.25rem;">
+            <img src="/assets/images/logo-footer-160.webp" srcset="/assets/images/logo-footer-160.webp 1x, /assets/images/logo-footer-320.webp 2x" loading="lazy" alt="صياف للتكييف" width="160" height="55" style="height: 50px; width: auto;">
+          </div>
+          <p style="color: #94a3b8; font-size: 0.92rem; line-height: 1.7; margin-bottom: 1.5rem;">
+            مركز صياف للتكييف — متخصصون في فك وتركيب ونقل وصيانة وتنظيف وتأسيس أجهزة التكييف الميدانية في مدينة الطائف وضواحيها بإشراف فنيين خبراء وضمان معتمد.
+          </p>
+          <div style="display: flex; gap: 0.85rem; align-items: center; flex-wrap: wrap;">
+            <a href="https://www.instagram.com/sayyaf_ac" target="_blank" rel="noopener noreferrer me" aria-label="حساب صياف للتكييف على إنستغرام" style="color: #cbd5e1; display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.88rem;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              <span>إنستغرام</span>
+            </a>
+            <span style="color: #64748b;">•</span>
+            <a href="https://www.facebook.com/sayyafac.official" target="_blank" rel="noopener noreferrer me" aria-label="صفحة صياف للتكييف على فيسبوك" style="color: #cbd5e1; display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.88rem;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+              <span>فيسبوك</span>
+            </a>
+            <span style="color: #64748b;">•</span>
+            <a href="https://www.tiktok.com/@sayyaf_ac" target="_blank" rel="noopener noreferrer me" aria-label="حساب صياف للتكييف على تيك توك" style="color: #cbd5e1; display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.88rem;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path></svg>
+              <span>تيك توك</span>
+            </a>
+            <span style="color: #64748b;">•</span>
+            <a href="https://www.pinterest.com/sayyafac/" target="_blank" rel="noopener noreferrer me" aria-label="حساب صياف للتكييف على بنترست" style="color: #cbd5e1; display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.88rem;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="8" y1="20" x2="12" y2="11"></line><path d="M10.7 14c.437 1.263 1.43 2 2.55 2c2.071 0 3.75 -1.554 3.75 -4a5 5 0 1 0 -9.7 1.7"></path><circle cx="12" cy="12" r="9"></circle></svg>
+              <span>بنترست</span>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title">خدمات التكييف بالطائف</h3>
+          <ul class="footer-links-list">
+            <li class="footer-link-item"><a href="/">فك وتركيب مكيفات بالطائف</a></li>
+            <li class="footer-link-item"><a href="/split-ac-installation-technician/">تركيب مكيفات سبليت</a></li>
+            <li class="footer-link-item"><a href="/maintenance/">صيانة وإصلاح مكيفات وتعبئة فريون</a></li>
+            <li class="footer-link-item"><a href="/cleaning/">تنظيف وغسيل مكيفات</a></li>
+            <li class="footer-link-item"><a href="/copper-piping/">تأسيس وتمديد مواسير نحاس مولر</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title">روابط مهمة</h3>
+          <ul class="footer-links-list">
+            <li class="footer-link-item"><a href="/services/">خدماتنا</a></li>
+            <li class="footer-link-item"><a href="/about/">من نحن</a></li>
+            <li class="footer-link-item"><a href="/contact/">تواصل معنا ومناطق التغطية</a></li>
+            <li class="footer-link-item"><a href="/articles/">المدونة</a></li>
+            <li class="footer-link-item"><a href="/privacy/">سياسة الخصوصية</a></li>
+            <li class="footer-link-item"><a href="/terms/">شروط الخدمة والضمان</a></li>
+            <li class="footer-link-item"><a href="/sitemap.xml">خريطة الموقع</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title">معلومات التواصل والمواعيد</h3>
+          <div class="footer-contact-info">
+            <div class="footer-contact-row">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <span>شارع عور، حي أم العراد، الرمز البريدي 26511، الطائف</span>
+            </div>
+            <div class="footer-contact-row">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /></svg>
+              <span>الهاتف المباشر: <a href="tel:+966538972324" style="color: #38bdf8; font-weight: 700;">0538972324</a></span>
+            </div>
+            <div class="footer-contact-row">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.225 8.225 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24-1.48 0-2.93-.39-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.32a8.19 8.19 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24m4.52 11.66c-.19-.09-1.12-.55-1.3-.61-.17-.07-.3-.1-.43.1-.12.19-.48.61-.59.74-.11.12-.22.14-.41.05-.19-.09-.8-.3-1.52-.94-.56-.5-1-1.12-1.11-1.31-.11-.19-.01-.29.08-.38.08-.09.19-.22.28-.33.09-.11.13-.19.19-.32.06-.13.03-.24-.02-.33-.05-.09-.43-1.04-.59-1.42-.16-.38-.32-.33-.44-.33h-.37c-.13 0-.34.05-.52.24-.18.19-.69.67-.69 1.64s.71 1.9 0.81 2.03c.1.14 1.39 2.13 3.37 2.99.47.2 0.84.33 1.13.42.48.15.91.13 1.25.08.38-.06 1.17-.48 1.33-.94.17-.46.17-.86.12-.94-.05-.08-.18-.13-.37-.22z" /></svg>
+              <span>واتساب: <a href="https://wa.me/966538972324?text=السلام%20عليكم،%20أحتاج%20خدمة%20تكييف%20في%20الطائف" target="_blank" rel="noopener noreferrer" style="color: #4ade80; font-weight: 700;">محادثة فورية (متاح 24 ساعة)</a></span>
+            </div>
+            <div class="footer-contact-row">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              <!--email_off--><span>البريد الإلكتروني: <a href="mailto:info@sayyafac.com" style="color: #38bdf8;">info@sayyafac.com</a></span><!--/email_off-->
+            </div>
+            <div class="footer-contact-row">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+              <span style="font-size: 0.88rem; line-height: 1.5;">ساعات العمل الميداني:<br>السبت – الخميس: 07:00 ص – 11:50 م<br>الجمعة: 02:00 م – 11:50 م</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <div>© 2026 صياف للتكييف. جميع الحقوق محفوظة.</div>
+        <div>خدمات فك وتركيب وتكييف ميدانية معتمدة بالطائف</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Action Bar -->
+  <div class="mobile-sticky-action-bar">
+    <a href="tel:+966538972324" class="mobile-sticky-btn btn-call">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /></svg>
+      <span>اتصال مباشر</span>
+    </a>
+    <a href="https://wa.me/966538972324?text=السلام%20عليكم،%20أحتاج%20استشارة%20مقاس%20مكيف%20في%20الطائف" class="mobile-sticky-btn btn-wa" target="_blank" rel="noopener noreferrer">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.225 8.225 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24-1.48 0-2.93-.39-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.32a8.19 8.19 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24m4.52 11.66c-.19-.09-1.12-.55-1.3-.61-.17-.07-.3-.1-.43.1-.12.19-.48.61-.59.74-.11.12-.22.14-.41.05-.19-.09-.8-.3-1.52-.94-.56-.5-1-1.12-1.11-1.31-.11-.19-.01-.29.08-.38.08-.09.19-.22.28-.33.09-.11.13-.19.19-.32.06-.13.03-.24-.02-.33-.05-.09-.43-1.04-.59-1.42-.16-.38-.32-.33-.44-.33h-.37c-.13 0-.34.05-.52.24-.18.19-.69.67-.69 1.64s.71 1.9 0.81 2.03c.1.14 1.39 2.13 3.37 2.99.47.2 0.84.33 1.13.42.48.15.91.13 1.25.08.38-.06 1.17-.48 1.33-.94.17-.46.17-.86.12-.94-.05-.08-.18-.13-.37-.22z" /></svg>
+      <span>واتساب</span>
+    </a>
+  </div>
+
+  <script src="/assets/js/main.min.js?v=20261126" defer></script>
+  <script src="/assets/js/calculators.min.js?v=20261214" defer></script>
+</body>
+
+</html>

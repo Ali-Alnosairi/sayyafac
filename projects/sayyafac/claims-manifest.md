@@ -79,3 +79,10 @@
 | **أوقات العمل الميداني** | السبت – الخميس: 07:00 ص – 11:50 م \| الجمعة: 02:00 م – 11:50 م. | موحد في الفوتر وشريط الأخبار وبيانات Schema و llms.txt. |
 | **خدمة حجز الواتساب** | استقبال الرسائل والمواقع وتأكيد الحجوزات على مدار 24 ساعة. | موثق في صفحة التواصل والأسئلة الشائعة. |
 | **التغطية الجغرافية بالطائف** | 25 حياً ومخططاً معتمداً في الطائف مقسمة إلى 4 قطاعات حسب أولوية الطلب. | موحد في Schema (`areaServed`) وشرائح الأحياء التفاعلية دون حشو عدادات مصطنعة. |
+
+## Owner-authorized Buffer profile mappings
+
+- Pinterest profile URL: https://www.pinterest.com/sayyafac
+  - Owner direction: the business owner requested that the social system discover and configure the connected Pinterest profile matching this business (Buffer account `bufferali`).
+  - Connection evidence: Buffer's live channel list returned `sayyafac` as a connected, unpaused Pinterest channel at this exact HTTPS URL; its normalized profile handle matches the business repository slug `sayyafac`.
+  - Use this exact profile URL as the account identity; do not substitute another business's same-platform channel.

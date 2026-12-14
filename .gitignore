@@ -7,3 +7,11 @@ Thumbs.db
 
 # Project export dumps
 /*_sayyafac_*.txt
+
+# Internal social-organization & agency readiness files (private — do not commit or deploy)
+social-organization/
+.social-organization/
+DELIVERY.md
+claims-manifest.md
+design/brand-identity.md
+research/

@@ -30,7 +30,7 @@
   <!-- صفحة فني تركيب مكيفات سبليت -->
   <url>
     <loc>https://sayyafac.com/split-ac-installation-technician/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <image:image>
       <image:loc>https://sayyafac.com/assets/images/install-ugine-dual-brackets.webp</image:loc>
       <image:title>تثبيت وحدات تكييف سبليت يوجين مزدوجة على كوابيل جدارية بالطائف</image:title>
@@ -54,7 +54,7 @@
   <!-- صفحة صيانة المكيفات -->
   <url>
     <loc>https://sayyafac.com/maintenance/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <image:image>
       <image:loc>https://sayyafac.com/assets/images/install-koolen-multi-bank.webp</image:loc>
       <image:title>فحص ضغوط الفريون والأحمال الكهربائية لوحدات مكيفات كولن خارجية في الطائف</image:title>
@@ -68,7 +68,7 @@
   <!-- صفحة تنظيف وغسيل المكيفات -->
   <url>
     <loc>https://sayyafac.com/cleaning/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <image:image>
       <image:loc>https://sayyafac.com/assets/images/install-after-aston-indoor.webp</image:loc>
       <image:title>وحدة مكيف سبليت داخلية بعد الغسيل والتعقيم الكامل بالموقع في الطائف</image:title>
@@ -82,7 +82,7 @@
   <!-- صفحة تأسيس وتمديد مواسير النحاس -->
   <url>
     <loc>https://sayyafac.com/copper-piping/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <image:image>
       <image:loc>https://sayyafac.com/assets/images/install-before-majlis.webp</image:loc>
       <image:title>تأسيس وتمديد مواسير النحاس والصرف داخل جدار مجلس بالطائف</image:title>
@@ -112,17 +112,45 @@
   <!-- مركز الأدلة الفنية -->
   <url>
     <loc>https://sayyafac.com/articles/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <image:image>
       <image:loc>https://sayyafac.com/assets/images/install-rooftop-koolen-rubber-mounts.webp</image:loc>
       <image:title>تركيب مكيف سبليت على السطح بقواعد ربل مطاطية بالطائف</image:title>
     </image:image>
   </url>
 
+  <!-- جدول وحاسبة استهلاك المكيفات بالريال 2026 و 2027 -->
+  <url>
+    <loc>https://sayyafac.com/articles/ac-electricity-consumption-guide/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <image:image>
+      <image:loc>https://sayyafac.com/assets/images/ac-electricity-saving-taif.webp</image:loc>
+      <image:title>مجلس منزلي في الطائف مزود بمكيف سبليت إنفرتر عالي الكفاءة لخفض استهلاك الكهرباء</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sayyafac.com/assets/images/install-commercial-lg-mosque.webp</image:loc>
+      <image:title>فحص كفاءة وأمبير مكيف دولابي كبير داخل مسجد في الطائف لضبط استهلاك الكهرباء</image:title>
+    </image:image>
+  </url>
+
+  <!-- حاسبة حجم المكيف المناسب لغرفتك في الطائف -->
+  <url>
+    <loc>https://sayyafac.com/articles/ac-size-btu-calculator/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <image:image>
+      <image:loc>https://sayyafac.com/assets/images/ac-room-sizing-taif-majlis.webp</image:loc>
+      <image:title>مجلس فسيح في الطائف يوضح توزيع مكيفين سبليت متقابلين وفق حسابات الـ BTU للمساحة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sayyafac.com/assets/images/install-aston-cantilever-bracket.webp</image:loc>
+      <image:title>تركيب وحدة مكيف سبليت خارجية بمقاس محسوب وموزون على كابولي جداري في الطائف</image:title>
+    </image:image>
+  </url>
+
   <!-- دليل التثبيت الهندسي لمكيفات السبليت وتأسيس النحاس -->
   <url>
     <loc>https://sayyafac.com/articles/split-ac-guide/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <image:image>
       <image:loc>https://sayyafac.com/assets/images/install-rooftop-koolen-rubber-mounts.webp</image:loc>
       <image:title>تركيب مكيف سبليت على السطح بقواعد ربل مطاطية بالطائف</image:title>
@@ -142,7 +170,7 @@
   <!-- دليل أنواع فريون المكيفات وضغوط التبريد -->
   <url>
     <loc>https://sayyafac.com/articles/freon-types-guide/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <image:image>
       <image:loc>https://sayyafac.com/assets/images/install-aston-outdoor-facade.webp</image:loc>
       <image:title>فحص ضغوط وشحن فريون أصلي لوحدة مكيف سبليت على واجهة مبنى بالطائف</image:title>
@@ -156,7 +184,7 @@
   <!-- دليل غسيل مكيف السبليت في مكانه بالموقع -->
   <url>
     <loc>https://sayyafac.com/articles/deep-cleaning-guide/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <image:image>
       <image:loc>https://sayyafac.com/assets/images/install-after-aston-indoor.webp</image:loc>
       <image:title>غسيل وتعقيم شامل لوحدة مكيف سبليت داخلية بالموقع في الطائف</image:title>
@@ -166,7 +194,7 @@
   <!-- دليل تشغيل وتدفئة مكيفات السبليت شتاءً في الطائف -->
   <url>
     <loc>https://sayyafac.com/articles/taif-winter-heating-guide/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <image:image>
       <image:loc>https://sayyafac.com/assets/images/install-ugine-dual-brackets.webp</image:loc>
       <image:title>تثبيت وحدات مكيف سبليت على كوابيل جدارية لمقاومة البرد والرياح بالطائف</image:title>
